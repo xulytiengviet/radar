@@ -1,11 +1,162 @@
 {
-  "updated_at": "2026-12-08T16:08:01.045410+00:00",
+  "updated_at": "2026-12-09T01:58:56.590633+00:00",
   "status": "ok",
-  "collected_count": 321,
-  "feed_failures": [
-    "HTTP Error 429: Too Many Requests"
-  ],
+  "collected_count": 417,
+  "feed_failures": [],
   "articles": [
+    {
+      "id": "549cac8486c5b01f2f35",
+      "title": "AI mở ra cơ hội nâng cao hiệu quả điều trị ung thư trẻ em tại Việt Nam - Báo Dân trí",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZUpfR09SdDNaQ3U2QVFHd05fSlBicUJTajgtdTN4QjdEWDlfMlFYLXdYcjVfeVpDM3lhOUhHN0toSG5Ybjg0UjBKbnhGUEx5cXZZZXdXU0k5cGFtZ3dzR1hvTEtaTDdIY0RtRWhJOEo3MG9WUmxHMVFUN3VLRjc3RGlQNGNGek1VcUgzcDVGWmluU1p1VHd3cUcwc0tVV05QMlktdF9GaXR0RXFzdXpPbEZERmtfR3RJTW03QmR3X04?oc=5",
+      "source": "Báo Dân trí",
+      "published": "2026-12-09T01:22:26+00:00",
+      "summary": "AI mở ra cơ hội nâng cao hiệu quả điều trị ung thư trẻ em tại Việt Nam Báo Dân trí",
+      "topic": "ai"
+    },
+    {
+      "id": "8b21277310a0b12317cd",
+      "title": "APEC 2027: Phát triển AI cần đi cùng nâng cao năng lực tư duy - Báo Tin tức và Dân tộc - TTXVN",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHU5ak9zVVJ1R3BBN081RDlOQ0dzdG1MbnhCVkxxTFVoVnNIWUdycmc4V1FiZ0tDaVZJZHNvOTR2ZUFTWEg1SWZJV2NzZzJfNkVBLUtRcTNZalVtay1nQk1GSGNwM3ZjZldjYl9CWlo5eGNOTkppMG41WDNSVEl2NGx0N29qZjZFR0JEdDdqUktqQzVSVWFrWVREUUhXR0k?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "published": "2026-12-09T01:16:58+00:00",
+      "summary": "APEC 2027: Phát triển AI cần đi cùng nâng cao năng lực tư duy Báo Tin tức và Dân tộc - TTXVN",
+      "topic": "ai"
+    },
+    {
+      "id": "9b016e7e8076b463e7bf",
+      "title": "Hàn Quốc chốt định hướng gia tăng sức mạnh quân sự mới, tập trung vào AI và UAV - Cổng thông tin đài tiếng nói Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaEltXzF2MDBpQTBEMnBYREZIX2Y3T3BQbU1GM0EyZzdHamh5dmtQblFfeEJqNVFmQzhZOWdKV3NkS1MtYVo5c1B4WTRDUDZOMnZxbkNfUzF2UmYwVmRvUlZuaGZvbURoWE5FVXoyNHNvbGN5dlV4T1BUWXVGcnR3LTVMMTBzX1ZsMmtpRWV5VUt0V21sVnB2Y0R6NmhRZ2NiRnBZTjY4aHc2U0dCRzlSSw?oc=5",
+      "source": "Cổng thông tin đài tiếng nói Việt Nam",
+      "published": "2026-12-09T00:36:00+00:00",
+      "summary": "Hàn Quốc chốt định hướng gia tăng sức mạnh quân sự mới, tập trung vào AI và UAV Cổng thông tin đài tiếng nói Việt Nam",
+      "topic": "robot"
+    },
+    {
+      "id": "6752dc43f043d4dbeae8",
+      "title": "Mô hình Chatbot AI giúp người dân vùng cao tiếp cận công nghệ số - Thông tấn xã Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0NaVjJLVWYyM2QzZDBBSjhKSW9yNThoeG5jRkNocEJDblRDM2o5MV9zWFpaWHlPbGtfN1Y3bDNaa1UzZzE3dVB5TDdTV0dqNTFMbm8tdDQxb3RvSVM1bUNORDZUdzltMm8wRmNDWlBfalB4bWl6andEc3hURVF5eFpOZGh1a0NoWTZsdG9jY2JtbHd5X0tiNmNYUHFSbEU?oc=5",
+      "source": "Thông tấn xã Việt Nam",
+      "published": "2026-12-09T00:16:00+00:00",
+      "summary": "Mô hình Chatbot AI giúp người dân vùng cao tiếp cận công nghệ số Thông tấn xã Việt Nam",
+      "topic": "ai"
+    },
+    {
+      "id": "7c950890de6620a64909",
+      "title": "Tên gọi AI bắt nguồn từ đâu, khác gì siêu trí tuệ? - Báo Dân trí",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRzhEV3BrNGpJNHBkUnNyaWRlbTFNSVNiNm1rSFg2M2lfVHB1YjNDcDVBU2NIaHduUEZJejliN0RRSFU3UVR5MUJnRUpRSDJobHdjWkNYSnlNMDViVTZmMExXZnlaRnBZWUdrMVhLTE1zTEtrUXhDTXpEeFhGVVRjb3ZlSVRSdzNnbWVoTThLVHNKMFhCN0owQVlkSUQwc093UU1tVw?oc=5",
+      "source": "Báo Dân trí",
+      "published": "2026-12-09T00:12:40+00:00",
+      "summary": "Tên gọi AI bắt nguồn từ đâu, khác gì siêu trí tuệ? Báo Dân trí",
+      "topic": "ai"
+    },
+    {
+      "id": "dfb81ab79ec1915d74f0",
+      "title": "Kết nối trí tuệ Việt Nam toàn cầu với những bài toán công nghệ chiến lược - Báo Công Lý",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWE84Z1ZETXpfTVJqcUpUVXRIQXdSTTdWVUQxeDAyUUtPOGpEVEVnQzY4NTBQNURIcFlZUk92cnV5bHJxUHBkaV9CZjd6c2UxOTRvREZ2WEllUFJqclBWbEwyQWpZdE14MDVpa1FSSVdZWVJFZTRfeE9VbHVWMjAwRGxET2N1NWVuVncwcDFxbXQ4bWx2eVI2cUpYYk1qZ2xhTmdLM3Nwc2hCdw?oc=5",
+      "source": "Báo Công Lý",
+      "published": "2026-12-08T23:50:00+00:00",
+      "summary": "Kết nối trí tuệ Việt Nam toàn cầu với những bài toán công nghệ chiến lược Báo Công Lý",
+      "topic": "science"
+    },
+    {
+      "id": "b782ab15f138c71a22e1",
+      "title": "Hanoi aims for the FDI sector to contribute 11-12% to its GRDP by 2030. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFRKa1BWYVlHZ1l5WmZiZDJpX09kM29oVnZYVUVUX0p5NHE1eFo1c0pWc0tMOHlRNjdSSGxZOGdVWkdZY2N4SFFJODFVZVBKbzdoMVlmSF92Z1F0TXQ4ajk5dF82TVp6RUFfVkt1RU1VVTRUbl93Q2E5aFNmUThLazY2Unotdmdnc1c1R2QyV1BscnFh?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-08T21:49:07+00:00",
+      "summary": "Hanoi aims for the FDI sector to contribute 11-12% to its GRDP by 2030. Vietnam.vn",
+      "topic": "science"
+    },
+    {
+      "id": "33559212eaba2fc5558d",
+      "title": "Trao quyền tự quyết cho AI, 78% doanh nghiệp Mỹ không tự tin vượt qua kiểm toán - Fili.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRkhXaW5UTHFqTzE4Mm5YQ2tGYkItZ2Fmendub3ZCRGlrOGxtd0l3cnloVTFmZEdqNWJQenZLZms5VVBmWGd2eVdYM09Zc2tzQ1FrXzFHeWZfSGhtSlhPXzI0WUFvRTBaeDJoZkZ5S21hOWkzRjgzZzNYOGJ5Z3ZrTElycU1SWnRzN3JkeWdnbWVyeHZxMnNIRG9UV2loRDdZRk9pa1hNUEpRTElNUVlPMzNzbDlWLTZ5?oc=5",
+      "source": "Fili.vn",
+      "published": "2026-12-08T20:48:45+00:00",
+      "summary": "Trao quyền tự quyết cho AI, 78% doanh nghiệp Mỹ không tự tin vượt qua kiểm toán Fili.vn",
+      "topic": "ai"
+    },
+    {
+      "id": "438da9f2a54dcd64d99b",
+      "title": "Gaining the upper hand in the AI-era cybersecurity race. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZU93RGE0Mml4aGhpb01INFQ1WEdaU2ZnaUV3OUZ4Njg1clY0V3gyaE5rZEc4a2U1c3U5MFlxcW12WmNyVlFfNzFLRExPOXRqMkQtbGllOV9ndzliUzVQUFU3SF9waG1jNXRIMTZBNU5oLVNjZXFNT0ZIWS1pdlhiNFRmNEo0YWM?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-08T19:35:43+00:00",
+      "summary": "Gaining the upper hand in the AI-era cybersecurity race. Vietnam.vn",
+      "topic": "security"
+    },
+    {
+      "id": "7d3e775af48a7a8a90e3",
+      "title": "Bộ trưởng Khoa học và Công nghệ lý giải 'Việt Nam đã làm chủ công nghệ lõi gì?' - Baolangson.vn",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeW9nazVlR3Rlc2U1bm1KNURHZnNmMnBaOWxkYUFjbUFSNGxobXk1RE5uSGhRWXkydWxRQXpxTDdBcnpCMnZMekR5MmZpRkNGRUg1U2hQSTlzMWh4UmVxV29GY1lJSHVKX1N4OXpSMEprVHpzRmc4V2hHZDNsemNmWFEyczdndTk0X0xrSTVCdlVyc1Rab2o2MWNBRnpOMG01aUdDQ1d0eTRETjlJNV9RVQ?oc=5",
+      "source": "Baolangson.vn",
+      "published": "2026-12-08T18:05:19+00:00",
+      "summary": "Bộ trưởng Khoa học và Công nghệ lý giải 'Việt Nam đã làm chủ công nghệ lõi gì?' Baolangson.vn",
+      "topic": "science"
+    },
+    {
+      "id": "06988847434c719168b8",
+      "title": "Lộ 150 tài khoản công vụ, TP.HCM siết an ninh mạng - Tạp chí An ninh mạng Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZXFhaVdTNHZDV09Nd2JFczlPTmROMVl6bTJBYXdONEdKNDM4TVhuVnZMdVdzOXJYUVR5VGxyR1p4d3RRYzhrTF9KMzhtOTVmTzg1bjBLNktFT0JVQjU3SXRxZGd6ZlFISERpYWlVYnZoRXgxSGVJc0kxekhXVlRfampabw?oc=5",
+      "source": "Tạp chí An ninh mạng Việt Nam",
+      "published": "2026-12-08T17:27:33+00:00",
+      "summary": "Lộ 150 tài khoản công vụ, TP.HCM siết an ninh mạng Tạp chí An ninh mạng Việt Nam",
+      "topic": "security"
+    },
+    {
+      "id": "add89ff8028e8b9bd97d",
+      "title": "Bộ Công an tham gia Triển lãm Quốc phòng Quốc tế Việt Nam lần thứ 3 - Tạp chí An ninh mạng Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU41bHl1dGk1OUJYMkZfS0JzNi1DSlJzc0hRREp5bWNBM09GTU40NW0zRkRUckYzOGlJUTdpYWFfTkpjQ09iaW1KTTVscmZwM0lBd0JyWFVIaGhOek14QUlRN1RpRjFCLTV6OGVWZko4cXEwQUdmQkg1VGRBTGtJa05EdjBkb3lxMF9TVm1GSFoyeHVhbFBSOW9XNA?oc=5",
+      "source": "Tạp chí An ninh mạng Việt Nam",
+      "published": "2026-12-08T17:27:33+00:00",
+      "summary": "Bộ Công an tham gia Triển lãm Quốc phòng Quốc tế Việt Nam lần thứ 3 Tạp chí An ninh mạng Việt Nam",
+      "topic": "security"
+    },
+    {
+      "id": "b4bcf290feda15b363c0",
+      "title": "Tập đoàn thực phẩm lớn nhất thế giới điều tra nghi vấn tấn công mạng - Tạp chí An ninh mạng Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjZ6Z2VyR1l1U051cTBkTFltbWZSdjc0YjY4NVA5WExwRkNTQ0dUY0IyODVrNkdfbGJvaVpOSHowVVE1b2xDVHBvOW9fTXN3c1J5WWxXb2cycG00OFhPYmVBUUtJaWl4MnVIenE0amRLQTRZZ3NySTY2S3BZOFFhVU1OOUtOcllSbTJMN1o2cEtNVlA5VTJaNmR4MW0?oc=5",
+      "source": "Tạp chí An ninh mạng Việt Nam",
+      "published": "2026-12-08T17:26:15+00:00",
+      "summary": "Tập đoàn thực phẩm lớn nhất thế giới điều tra nghi vấn tấn công mạng Tạp chí An ninh mạng Việt Nam",
+      "topic": "security"
+    },
+    {
+      "id": "142e24f83e93c20b8a71",
+      "title": "Techfest 2026 bàn cách giữ chân kỳ lân công nghệ Việt - VnExpress",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY1dJNEdBS1V5emdhdGp6Zndhcnc1a0haX283VVdkZlRtekE1ckxtOXpkQnFOOC1sZ3pJdktsVXNKV19yOWVicVBlTjExb19NUmJxeERTX3laRTA5bC1Xdks2MGtTemZlOEFyT19jaUVuX2E5bll3cTJDaUlxRjFidW5aVU9TSS15VEJ1OFBrUXNPQQ?oc=5",
+      "source": "VnExpress",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "Techfest 2026 bàn cách giữ chân kỳ lân công nghệ Việt VnExpress",
+      "topic": "science"
+    },
+    {
+      "id": "60e93a35b178f9510cff",
+      "title": "Tái cấu trúc các chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia giai đoạn 2026 - 2035 - mst.gov.vn",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUgxSC1oUE5teWJwUXRqUWo1MW9teUJzaF9WSThOZ01uakdabHVuNmJ3VXNuU2RVTEsyVDFnY3hacUhKR2EwSVhYSzNmay13bjVfM3VXUURFVVd0NmlpMUhNNnJYVE80WmdST1l4X0R3a1lsY3lSQ0ZHYzl4YjJTSGpVcWNBZWd6NjYtdkZFRHJwWEFHX2N0SndkRTVJdWFPWm5UY3JwZHRKbU1DdUw2d1lSR2NxY1JfS292ZkZrTTUzX1lDeHkyLWd0SFdBaE9pRnIwS3dR?oc=5",
+      "source": "mst.gov.vn",
+      "published": "2026-12-08T16:46:47+00:00",
+      "summary": "Tái cấu trúc các chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia giai đoạn 2026 - 2035 mst.gov.vn",
+      "topic": "science"
+    },
+    {
+      "id": "c54390d946937e3e78d3",
+      "title": "Việt Nam có thêm 2 trung tâm dữ liệu AI - Báo Dân trí",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVRwQzJWRkt5SEZFM3piaGNtc19UQThYUXJ4bm9McGZ2SnhZNnRoRmRCczZpVW9zaTQydk1LMzZMWjBIQkNGZWFJZTE4WmNVRmNVWE9sUUlvdEt4MGthMVMyMzJ2TUdtY1lTTElDMmN5QldLUktZaWdVa1NZOGZYeDlzUTEwVGl6TmQ0eDJPZlFUTGNsZjYyaQ?oc=5",
+      "source": "Báo Dân trí",
+      "published": "2026-12-08T16:13:04+00:00",
+      "summary": "Việt Nam có thêm 2 trung tâm dữ liệu AI Báo Dân trí",
+      "topic": "ai"
+    },
+    {
+      "id": "86df0dc8530bf4eabf8a",
+      "title": "Brazil: Trang trại bò sữa hoàn toàn tự động nhờ trí tuệ nhân tạo - VTV.vn",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVEpPNEdXVU91dlVzMTVIUkc1R2xIZWMwYUhnVWlIRFVNM21JQkxjWVdIQVk0NXdlTlhEX1BNOXgxSjhpdDRBa21JOWFWMkJoMWk0ci1ucWF6c3hpQVpHZjMzTTVaWmh1dXVNRzltV2hlSFU3N3lUdXphQ2d4cmNHMHEydVE4Qk1WdFNXQ0FZY1BCLXl5TnJZV2NwNDdaNVN6dnBR?oc=5",
+      "source": "VTV.vn",
+      "published": "2026-12-08T16:04:00+00:00",
+      "summary": "Brazil: Trang trại bò sữa hoàn toàn tự động nhờ trí tuệ nhân tạo VTV.vn",
+      "topic": "ai"
+    },
     {
       "id": "0d167b9a37249de310df",
       "title": "Giữ điều tử tế trong thế giới AI - Báo Đồng Tháp",
@@ -14,6 +165,51 @@
       "published": "2026-12-08T16:02:00+00:00",
       "summary": "Giữ điều tử tế trong thế giới AI Báo Đồng Tháp",
       "topic": "security"
+    },
+    {
+      "id": "785ab7e8d2823ff97700",
+      "title": "Việt Nam có cơ hội đi nhanh AI trong y tế, nhưng phải bắt đầu từ dữ liệu của người Việt - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVlXM0RIMmlEWWxwc0xDekdMVlRZbHNTVm85RTFWVDBRTTlGMFA0S2R2cjRVSnBINnVGQ2lKNVZPWVBnZFRQQTRKNFZGei1ZUXJjTGxZUlBYVkdOcUxTaEkyZ0RNdndHUm1xSmp6N0hlWndYZHFtMVlwVE1QdFdMYzZsNzY1V1JNY2xEeHg3NXk5cXVWWlo3NFZpd1JMaGk2UUVKanlZYXZ2ajBIenc?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-08T16:01:30+00:00",
+      "summary": "Việt Nam có cơ hội đi nhanh AI trong y tế, nhưng phải bắt đầu từ dữ liệu của người Việt Vietnam.vn",
+      "topic": "ai"
+    },
+    {
+      "id": "517520d3c20ccedb69fc",
+      "title": "Thành lập liên minh về tác nhân AI - VTV.vn",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qdGQ2X29Tbi03aUp3RHNWN09xckpRby1adzJBZ3NmY2luSXhzRnZkSDgxQ1h1eUNLMENqdDZEaTh6Vi1WM3l6d3pIbnduNlhUOXZNUE45a2FMTzJERDR1MnJNNTQzTGhETHB6MnFQMHA3VkVZSERnc0dmLXY?oc=5",
+      "source": "VTV.vn",
+      "published": "2026-12-08T15:57:00+00:00",
+      "summary": "Thành lập liên minh về tác nhân AI VTV.vn",
+      "topic": "ai"
+    },
+    {
+      "id": "0fd5de48dffcf4a477b4",
+      "title": "Hàng Việt ra thế giới, cạnh tranh bằng công nghệ và tài sản trí tuệ - Báo Nhân Dân điện tử",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWtsd2dxOWFnZzU1elNNQ2MzdDgxY0pTWlB5dDJBM1Nha2N1NmdBbjRLNTFESXlDTEJhVDhYby1nTk81SFBrSEZKdDVhM0pNY2g5S2E0bHdPSnVvSTZYVVk2Rkg1UnNEV1FXTDZ6SExEdjZoeUx1bjMxQnhoWVMtenpCZFFsWXNCS3prTnF0UGZKQnBLQTBNdWRrTXdudDNuMEpPZg?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "published": "2026-12-08T15:27:13+00:00",
+      "summary": "Hàng Việt ra thế giới, cạnh tranh bằng công nghệ và tài sản trí tuệ Báo Nhân Dân điện tử",
+      "topic": "science"
+    },
+    {
+      "id": "7df8fb91ec26905cc442",
+      "title": "Việt Nam tăng tốc phát triển hạ tầng dữ liệu phục vụ trí tuệ nhân tạo - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRC1NRmVtd0ZJRW84ZFRTVU1DZ3JVQjRiYkQ3ekh2NkZvSVBSTEJ2azVxbTlJOUJiVnd1UWNZUzhHTmZ3ZFFXWFRLR1AtVHpURW8xV2ZLOWVBN2ZaSlJzZmEwbkN5OHNWSXRlVjBicXdpSjZ1YlRQRHpXN21qd3RKSlZpUllHU0hFLUdjRGxjT0lLSmZ4ckRV?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-08T15:23:32+00:00",
+      "summary": "Việt Nam tăng tốc phát triển hạ tầng dữ liệu phục vụ trí tuệ nhân tạo Vietnam.vn",
+      "topic": "ai"
+    },
+    {
+      "id": "319b1422f546300322f0",
+      "title": "Ba tỉnh miền Tây ưu tiên công nghệ cho cá tra, dừa và tôm - Báo Nhân Dân điện tử",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFFjRjZUVm05MWZMNzJjTjZHdklXc2F4amJQTEt4ZklVdF9VQWs5a255cThHLU5wRm1MLVozam54eE9rUFRqOHVGMUhPM1JCTVRxM0J0ZV90QmVDOXpvU0d2dExtQ2QtVGFMZzQ0dWlHYlZEUWFNbk9TTElCMVJqUW80X1JtanBTUkRxN2pfVjBRcTZmOUMw?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "published": "2026-12-08T15:18:09+00:00",
+      "summary": "Ba tỉnh miền Tây ưu tiên công nghệ cho cá tra, dừa và tôm Báo Nhân Dân điện tử",
+      "topic": "science"
     },
     {
       "id": "b39f7fa09169eb1703ac",
@@ -31,6 +227,15 @@
       "source": "Vietnam.vn",
       "published": "2026-12-08T15:14:05+00:00",
       "summary": "The \"One Citizen, One Intellectual Property\" program aims to foster creativity in Nghe An. Vietnam.vn",
+      "topic": "science"
+    },
+    {
+      "id": "ed36897dff8890a09a72",
+      "title": "Đồng hành, tạo điều kiện để kiều bào đóng góp cho sự phát triển đất nước - mst.gov.vn",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEZrSXJDTU0wa2gya2dxb05RUm5vVTNDOTVmNTlNQVRwMm5fbnFQcE85UzJvaHZvSVJlLXRXMDdFOTdmVVlOUzJZc25remZOZjdEeU1zai1sdE5YZ21aOHVFWUhGaWRfY1lGNzRvWmdydk5uTy15TmxPNWZuWEJWWVlqQ1ltTUZ3b0ZBd1NzRkdQbEFMQjI2QXFFSEtPbTZQNjYxRVg5VExXemdCbVRqeldvYw?oc=5",
+      "source": "mst.gov.vn",
+      "published": "2026-12-08T15:12:00+00:00",
+      "summary": "Đồng hành, tạo điều kiện để kiều bào đóng góp cho sự phát triển đất nước mst.gov.vn",
       "topic": "science"
     },
     {
@@ -52,12 +257,48 @@
       "topic": "security"
     },
     {
+      "id": "3abde8770c8dc96a6496",
+      "title": "20 biên bản ghi nhớ hợp tác được ký kết tại Ngày hội khoa học, công nghệ và đổi mới sáng tạo tỉnh Hưng Yên năm 2026 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVThsOFg5a3FrcDRnRjc0NXJMVUt0enU0TmpnTzZoSEx1Qm0tRU9BNDFoVjNrY1ZYMzAxcDZGd1ZkYk5kODZiLXJXT2VScGVMdHhpR0VSbkwwZHlhczFWS0Y4cURMODhsUnI5bTdkR0N0NlR2WjJJWTI2VWljTF9IUWFSSnFxMXZwSUZhMmVvN1kyQjRmdlc1RnJpZTcwcEpYd3lKdE5QaEhZVWNyQ21HSjJLQTlhZU5zbERNZ0tmTGhmSHR4MGJfLV85V0NBMXVjUzN2d0VOaw?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-08T14:53:37+00:00",
+      "summary": "20 biên bản ghi nhớ hợp tác được ký kết tại Ngày hội khoa học, công nghệ và đổi mới sáng tạo tỉnh Hưng Yên năm 2026 Vietnam.vn",
+      "topic": "science"
+    },
+    {
+      "id": "2da4ee1d09cc7e64aa72",
+      "title": "Viettel sẽ xây 20 “nhà máy AI”, tham vọng chiếm lĩnh hạ tầng số Việt Nam - Báo VietNamNet",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRHNoQU80V1M2RVJCbjZFbmw0Y2RtTnhLaG5yZkJsNDhWTGpKa09BRDlCNlpjX3oza3paT3R5ZUpMdHJLZFNtYjhPLVYyWFFKcUZRNjJmSHZZWmR4WmVIWlZ3cEh3R2xja0tqaElqWi1UUFhQS21GQlAxM05VVkFWLUFQVGVmLVNZZVpkWnJya2pwOUhuNENPRXN6R29aM0RybHBKZDNWZw?oc=5",
+      "source": "Báo VietNamNet",
+      "published": "2026-12-08T14:53:00+00:00",
+      "summary": "Viettel sẽ xây 20 “nhà máy AI”, tham vọng chiếm lĩnh hạ tầng số Việt Nam Báo VietNamNet",
+      "topic": "ai"
+    },
+    {
       "id": "9e052289a0b48f06aa5b",
       "title": "5 rào cản khiến ứng dụng AI chưa mang lại giá trị kinh doanh thiết thực - Tạp chí Diễn đàn Doanh nghiệp",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFV5Ym1OR29Yc2VRWWNCWVhJSDhVbEw1S0tMcXNmLUFmYlpZNUs5M1FjTVpqM3N4SFIzdVlocWl5MFFGNHBmMFdtWmJYNzA5Y2pNMDlyeHJVYXNTcUJVZERxSElCUkltbHZSZHRXZG1YVk45YkFKYzdoY28wQmozMTJhRXRZNEx3VTdPa1VFbVJSMXAzUlM5LWkwczVMWk90QmhIS2U4RWp6VGZwQ1JaN0ZBNk9qdw?oc=5",
       "source": "Tạp chí Diễn đàn Doanh nghiệp",
       "published": "2026-12-08T14:20:01+00:00",
       "summary": "5 rào cản khiến ứng dụng AI chưa mang lại giá trị kinh doanh thiết thực Tạp chí Diễn đàn Doanh nghiệp",
+      "topic": "ai"
+    },
+    {
+      "id": "da3e86910920efdf50cd",
+      "title": "Viettel đưa vào vận hành 2 trung tâm dữ liệu AI - Tạp chí KH&CN Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOal9Wd0dHbnA0Sm44THpoWjgzZC1tMXBqZkt0OFd5NjFFWTl3MmhBZGM3NFlReFdSRWp1bzRLckRKQ3NoOFRRNnVsYXl6VVlKVFZuRGhXcGkwQXpwWTVLZ0I3dS1fbTJBTnVlc0FBeHVmUU9hZEprZmlNbm5TNjdjSA?oc=5",
+      "source": "Tạp chí KH&CN Việt Nam",
+      "published": "2026-12-08T14:01:01+00:00",
+      "summary": "Viettel đưa vào vận hành 2 trung tâm dữ liệu AI Tạp chí KH&CN Việt Nam",
+      "topic": "science"
+    },
+    {
+      "id": "e3ab8db1be6ac3b715e8",
+      "title": "Giữ điều tử tế trong thế giới AI - Báo Nhân Dân điện tử",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKd3hlekNhNTR1MWxJY0V6VVhSNGdVazctWGFvVF9Gb1VqUmpBZWVGTXpzcEwzRlJTVVNiU0dxZk1ZRTBDRl9KZkVnMkhsLTM0czU3bGVRZGQyZ0toY05ZOWtHMi1RNTVfcUhhOHZRd0RkRFE4aUtJ?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "published": "2026-12-08T13:51:42+00:00",
+      "summary": "Giữ điều tử tế trong thế giới AI Báo Nhân Dân điện tử",
       "topic": "ai"
     },
     {
@@ -70,12 +311,48 @@
       "topic": "ai"
     },
     {
+      "id": "3a8fc1e67a1d00aa67f3",
+      "title": "Legion Security chính thức cung cấp rộng rãi lực lượng an ninh vận hành bằng tác tử AI - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNenN5SVR6NFdZUUVOdEZJcG81dFJJd05QTG5tSm1pOHJPQ19lOEN5NTJaMUk1YXJTdDM2QUd3WndHRFp4UzY2V3hJaDlreUZXSXdoU2stZDZMLVBvQjcyZHVSWmlSMm4tNktUYktsbjc1SW4xcXViVUhVMzE2Xzh2VHRUT0JDb3E5Y0JTalYwOEhiem9wUjhxTA?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-08T13:33:03+00:00",
+      "summary": "Legion Security chính thức cung cấp rộng rãi lực lượng an ninh vận hành bằng tác tử AI Unite.AI",
+      "topic": "security"
+    },
+    {
+      "id": "f708d835126a0efa5e11",
+      "title": "Đổi mới sáng tạo và chuyển đổi số - Mở rộng hợp tác xuyên biên giới - mst.gov.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaU9naVVJeldLZm5fbVU1NVl5NWxtcTJkV3dtR01EUXU4RGlVZ3VtV0xWMm1QREI4MllFZUVzLW5UcVp6VkcwSXItSjdjbEVYWVVsUkt5MFVPNmd6X1hzV1dmNm9Fc0JVclNVVGJ4NE9iLUJIY1lXaVViY1lCTmRHWmFfaEJJVU9adUJBTmlnN1NxYmNfNVVSQjdOTWhvTUZBLTBEcVNBeTBHOWc?oc=5",
+      "source": "mst.gov.vn",
+      "published": "2026-12-08T13:14:00+00:00",
+      "summary": "Đổi mới sáng tạo và chuyển đổi số - Mở rộng hợp tác xuyên biên giới mst.gov.vn",
+      "topic": "science"
+    },
+    {
       "id": "6926931fc011a9671f04",
       "title": "Nâng cao nhận thức về trách nhiệm, đạo đức và văn hóa khi sử dụng AI - Cổng Thông tin điện tử Bộ Công an",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmlQN0F5TDdfNTA0Z1FXWWZvOHFJeHo1SDRucmc2QVNXRW5FMXdwVDNWOU1NdVZKWHQzeEdvSzl1UUw3aFQzbVU5dmN2TTNiYUdVei1oQWk5TkhqVHVlN2JKY0RKVGJaZFlhdG5BNV9KaWxwS3pkRXc1VDZzbzZ6dFhTdmlFbno0Q3g5RVpsTkJVckJXREIzeEcxWENCUy1zN3o4X0taaWYzbHdJSW53TVZXMFNQUQ?oc=5",
       "source": "Cổng Thông tin điện tử Bộ Công an",
       "published": "2026-12-08T12:53:43+00:00",
       "summary": "Nâng cao nhận thức về trách nhiệm, đạo đức và văn hóa khi sử dụng AI Cổng Thông tin điện tử Bộ Công an",
+      "topic": "ai"
+    },
+    {
+      "id": "62fe4ce06c6a61e9f8af",
+      "title": "Những vùng xám đáng lo ngại khi AI len sâu vào đời sống - Tạp chí An ninh mạng Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTUxSWlZ4VU9LbDMzSWY1N1dWdm41OHRjMHl2OW84eDh0MFd6Y25pOWRmbE92WkhEb0ZsZDNsUmMwaUxRb1VvYkJMaGFHWTNNLUFNSDlPaTE1Y1VFZ25USHd3blBhWDMzWTRKb3Nyc2IxUFNiRDJkRHE4UzhIRVJQYy0weUYyWERHZ2Fr?oc=5",
+      "source": "Tạp chí An ninh mạng Việt Nam",
+      "published": "2026-12-08T12:49:34+00:00",
+      "summary": "Những vùng xám đáng lo ngại khi AI len sâu vào đời sống Tạp chí An ninh mạng Việt Nam",
+      "topic": "security"
+    },
+    {
+      "id": "88155f2339a9e23cd296",
+      "title": "Dữ liệu giao thông thông minh và thu phí đa làn tự do - Tạp chí An ninh mạng Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc21NUHZaVE93Zi0waGJLWjU5anllLWcwZmgzR050UWFBdnNLYUZVTmtOVmdXaWpadklXRXV4LXJPRTFGU05YN0hNNFAtNVVzbGRVanBrN3JVZVo2TVhwYnBLYnJvNW9ha3lxRUJtOVdVUndCQndJdW8tbldxSjNIWVY1bXp3NGk4?oc=5",
+      "source": "Tạp chí An ninh mạng Việt Nam",
+      "published": "2026-12-08T12:49:34+00:00",
+      "summary": "Dữ liệu giao thông thông minh và thu phí đa làn tự do Tạp chí An ninh mạng Việt Nam",
       "topic": "security"
     },
     {
@@ -106,12 +383,39 @@
       "topic": "ai"
     },
     {
+      "id": "6f132251108d6206b449",
+      "title": "SEMIEXPO Việt Nam 2026: Kết nối nhà đầu tư bán dẫn toàn cầu với doanh nghiệp công nghiệp hỗ trợ trong nước - dangcongsan.vn",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOW1OSXM3NUhBZ0xWNmo3TTUzbzgzbnotdmhGT1FIUmYyNGczT1FEWlBQOGhTNEpJLTkzajZmVWIxRmdpOUgtMVhfb3N2TjVqU2VKQ3pNYnBEb3FZaE9SOXV6SmlaYy1SYnNEZ1NReUpRdXVsWHcwbUlfZ0ltazd1YnpWRFpMVlNGYUhrY2xiclNQcmpPZXloOUNTQnVnbU9TeTNHWHNEMWlpNjFYNXkxX3lrUERZNEtNbXRwR0ZIWlQtRzZyQ3JmcWU2Zjh2MGdhWUFnVlFiNG5CNHI5THo2d3dBU0thZTk3bTVpYWxJRmwtc1hBN1Fv?oc=5",
+      "source": "dangcongsan.vn",
+      "published": "2026-12-08T12:23:00+00:00",
+      "summary": "SEMIEXPO Việt Nam 2026: Kết nối nhà đầu tư bán dẫn toàn cầu với doanh nghiệp công nghiệp hỗ trợ trong nước dangcongsan.vn",
+      "topic": "science"
+    },
+    {
+      "id": "f0823a26fd8f300e4b3b",
+      "title": "AI trong đời sống: Nhận diện những vùng xám phía sau tiện ích công nghệ - Tạp chí KH&CN Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW91OGJycEpVVWxGM21KQ1lfWnBsbEF5NnMyTVJacGVhXzFTOUMtUW16aW5HeTNDbVc4bXk2Y3BUcHlodmhZUXBXSXRtVHZuTGVFOERmTUs4ZTRSLTJoNHVVMDkyWU5sd1A5U0VOLUpReGNmYVJSelJwcThzcURudnJKNDVIdDZjLXo4S0FzM1FFNjlBY2VabVR3QnQzNE0?oc=5",
+      "source": "Tạp chí KH&CN Việt Nam",
+      "published": "2026-12-08T11:55:01+00:00",
+      "summary": "AI trong đời sống: Nhận diện những vùng xám phía sau tiện ích công nghệ Tạp chí KH&CN Việt Nam",
+      "topic": "ai"
+    },
+    {
       "id": "1e0f615826b5aca1c3fb",
       "title": "Giữ điều tử tế trong thế giới AI và những cảnh báo từ chuyên gia - Báo Pháp Luật Việt Nam",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRVM0dU5rd3VEZTFDanp4QTVkbHktTkljdW1wVE4tZDIwbVM2NlFfWEFNTkthQzF2YnZqOFozTVRtckp4SnFUclBMbXY4TjdnU05FRVR4YUJKV0l6UENTNGlKNXpDSEdxT1c1R3lERVVZeWZlZmVFcUszaVlYSHRHUW5lT2tvdnhwV1k5Mnl5NWo0ckRfYzRR?oc=5",
       "source": "Báo Pháp Luật Việt Nam",
       "published": "2026-12-08T11:39:29+00:00",
       "summary": "Giữ điều tử tế trong thế giới AI và những cảnh báo từ chuyên gia Báo Pháp Luật Việt Nam",
+      "topic": "ai"
+    },
+    {
+      "id": "7eabccbcfe82a1823a02",
+      "title": "Ứng dụng AI mở ra triển vọng mới trong điều trị ung thư - Báo Đại biểu Nhân dân",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0N4Ymdlb0oyMllsSzFqQThSUUx2UVpsMHhWYWxMcTFLc1BVelRWaTlQZFYwRGdKZVlhLUR2amhua3dIajFJSjY2UjZ6bldVRFR6OFJLQUZ6a0tZYWVuMWFETm5nbGhhanlETWVPbTJKUWFXLWtJU2x1eHdTcVgyY2VFZ0k2T24yX1NFZXU1aXVRZGdPWGRfTkQ3cw?oc=5",
+      "source": "Báo Đại biểu Nhân dân",
+      "published": "2026-12-08T11:31:01+00:00",
+      "summary": "Ứng dụng AI mở ra triển vọng mới trong điều trị ung thư Báo Đại biểu Nhân dân",
       "topic": "ai"
     },
     {
@@ -160,6 +464,15 @@
       "topic": "ai"
     },
     {
+      "id": "1b0112276c5474a17d6e",
+      "title": "Nhà khoa học VinFuture: AI mở cơ hội để Việt Nam vươn lên dẫn dắt các giải pháp y tế số - Dân tộc và Phát triển",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM05kQmFnV01ZUndyWS1jcGlaajIza3BWRFhtYnl4Z3V4Qk1naGpSNmQtMnVMSXhCeVpySF9OTkp3WGk1R3ZrdTJvQzhRR0dOQ2Q2ZkdzSTVFYmFJaUhKYl9FMUFVUDFfYkwwSlVkNHMxdDd5amtxM0dCelZtVjFkTkl5NHQ1aUEzcFF0eF9CQ0l0SG5GX3NjdTB4djU0Qm03azlEcW9oMjc4d3lPV25lUmxVU093WGJuTV9nbTgza2lCbHp6Y2lJUGcwVDNjQXJv?oc=5",
+      "source": "Dân tộc và Phát triển",
+      "published": "2026-12-08T10:47:01+00:00",
+      "summary": "Nhà khoa học VinFuture: AI mở cơ hội để Việt Nam vươn lên dẫn dắt các giải pháp y tế số Dân tộc và Phát triển",
+      "topic": "ai"
+    },
+    {
       "id": "6f55e15da9c92a3401ec",
       "title": "AI in everyday life: Identifying existing 'grey areas' - Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamhrRWlfdG11d2Ytb1JRQ0NRNVN0bVE0ajBLdGZWRlZWUzIyUUItSWdDUml4SUlaYXhoZ3FWMHVkaU5vdHJWXzFFMWtPLVQ2SFJ6MEY3bjRzdFFuRHVRdmUwZUhyeXFoczUxX0dKckZjVk9FNG5UdFdwZ3A0OGx0RXNnTWktT21kY3c?oc=5",
@@ -178,12 +491,30 @@
       "topic": "science"
     },
     {
+      "id": "11a6a0df540a23c64e46",
+      "title": "Mỹ xác nhận sự cố an ninh mạng tại Bộ Ngoại giao - Báo Bảo vệ pháp luật",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeW9vOWh3YkxDeFdmLUNXLVFTb2RrVW1LMHd4ZmY3b2pKdFJsMGhTT2d2RUE3dHU2N0duYlM5WEtNbWZOMFVzckxSeVhka2o1UExtaTVYWjFpWm1TbzUzRmVJRDdabkx2X0hndlEzMkdOTzJkcklsNjdrc3MzSi1fZXNuQ0xScWF2TTNSSHh3bXlDTFlHa1hJUUtOc3ZPUWNfbHZr?oc=5",
+      "source": "Báo Bảo vệ pháp luật",
+      "published": "2026-12-08T10:29:00+00:00",
+      "summary": "Mỹ xác nhận sự cố an ninh mạng tại Bộ Ngoại giao Báo Bảo vệ pháp luật",
+      "topic": "security"
+    },
+    {
       "id": "b2b6ae7f2bac0718b00b",
-      "title": "Diễn tập thực chiến ứng cứu, xử lý sự cố an ninh mạng đợt 2 - Báo Cao Bằng",
+      "title": "Diễn tập thực chiến ứng cứu, xử lý sự cố an ninh mạng đợt 2 - Báo Cao Bằng điện tử",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3J4TkpnTjdnWF9jUmo3UlRtZ2FvQlJLYk5PYkpsWXd3YjZ3T1hZajFGTkZ1bmw3aXRzN3Zxb29CdmNpSVF2T2RlNjRGNXUzc29nS0ttd05rUFBvRnN1WWlxWURKUUxyVGk2dmZrOFphUWFqSXd3azRYaW5MbTZjdzJ0SWctTGs5cGdOc3lHY29DZDZ2eS1pVA?oc=5",
-      "source": "Báo Cao Bằng",
+      "source": "Báo Cao Bằng điện tử",
       "published": "2026-12-08T10:19:48+00:00",
-      "summary": "Diễn tập thực chiến ứng cứu, xử lý sự cố an ninh mạng đợt 2 Báo Cao Bằng",
+      "summary": "Diễn tập thực chiến ứng cứu, xử lý sự cố an ninh mạng đợt 2 Báo Cao Bằng điện tử",
+      "topic": "security"
+    },
+    {
+      "id": "2c86d540466ae8545461",
+      "title": "AI xử lý công việc chỉ mất 10 phút, người trẻ mất cơ hội rèn nghề? - VIETTIMES",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFY2SDM4a0tzLVRIZnZTNFJpY1E3dUl6UHgwa2FjYlRGa2kyTldHc1F2TW5fcWFCck1tM3lzbl9uWThPWHA1UWJtd3ZHWkt0Q3ZDVEI4N0tPbEVCdHRYV2NIQ3lZX2g2c3ZuRk9jUTRTdWRidXYzM2UyZjZ2UXZCSF9CdnVNNEgzTzhtUkdZVjFuSUxpX204ZXo4a09laVRYNDZv?oc=5",
+      "source": "VIETTIMES",
+      "published": "2026-12-08T10:18:12+00:00",
+      "summary": "AI xử lý công việc chỉ mất 10 phút, người trẻ mất cơ hội rèn nghề? VIETTIMES",
       "topic": "security"
     },
     {
@@ -196,6 +527,15 @@
       "topic": "ai"
     },
     {
+      "id": "04a419bededd5ce652a5",
+      "title": "Huy động trí tuệ Việt Nam trên toàn cầu để làm chủ công nghệ chiến lược - VTC News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1B5MklQbnJJWWlrS2x3aWo4M3Zfa1F6R3d6TnAta0ZhaEMxNE5aNXlielI3RURIZlJIa1cxUDV3YS14N0FiNWFlXzU5V3hPckI3ZjdfMnJPYmF3d3R0dE11N1BqYmFaNXg0WEJ4SVh0TG9XZTZULVkxalFDNkJuWFoyNnJRRWczY1lHaFZ4cEItRkdZRmMxU3ZNR3o3WkYycWtLNUFoVEs?oc=5",
+      "source": "VTC News",
+      "published": "2026-12-08T09:48:03+00:00",
+      "summary": "Huy động trí tuệ Việt Nam trên toàn cầu để làm chủ công nghệ chiến lược VTC News",
+      "topic": "science"
+    },
+    {
       "id": "7af476919f505a3e38a4",
       "title": "AI mở ra cơ hội nâng cao chất lượng chăm sóc sức khỏe - BÁO SÀI GÒN GIẢI PHÓNG",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVQ2MzV5UnlNTlFLTzlwVTU3V252SjBCZ2p6alNBa0drZlNickZEelBrZzRjMFJzbnlzRlN2SUZ0UlRKRFJNaC1uTndlOGRqQ0o2bkhxSTNXZWhhXzZoYWppb2szUEt2OG00ZnJ1M2dDYTdaOGlwcXpITzZwTndxYUI5S2N0Zm9NZDI4YklGcWRQZnBBNGtGag?oc=5",
@@ -203,6 +543,15 @@
       "published": "2026-12-08T09:46:54+00:00",
       "summary": "AI mở ra cơ hội nâng cao chất lượng chăm sóc sức khỏe BÁO SÀI GÒN GIẢI PHÓNG",
       "topic": "ai"
+    },
+    {
+      "id": "720bd1407c6a4ee3eaaf",
+      "title": "Ho Chi Minh City will provide up to 8 billion VND in support to semiconductor chip design companies. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWDBkN0ZWT2pXbTlnTWI3bk5MQUgteC1Ccl9iVXcycWZ1RWgxaFBEa1ZNaVd3ZzRWaDRCMnNHcHBSRklPWDF2UWl5NzhvcmpLem40QUg0Y2ZsQzR5T2o0R2Vfb0F1bTNmZ1R4LWg0MzFzemtkS1FVbHRyS0g5VFpVMHBLVW5EN1JoWTJmLTVmSXNlYm4wRFpGdTVzVlhqc0k?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-08T09:36:04+00:00",
+      "summary": "Ho Chi Minh City will provide up to 8 billion VND in support to semiconductor chip design companies. Vietnam.vn",
+      "topic": "science"
     },
     {
       "id": "7ecdaff110ef14e9aa27",
@@ -230,6 +579,15 @@
       "published": "2026-12-08T09:28:54+00:00",
       "summary": "AI trở thành đối thủ của ca sĩ: Thị trường mới và bản quyền Báo Văn Hóa",
       "topic": "ai"
+    },
+    {
+      "id": "0ab6dc98eef122ff5b8e",
+      "title": "Vinachem ký kết thỏa thuận hợp tác với Trường Đại học Công nghiệp Việt Trì về đào tạo, nghiên cứu khoa học và chuyển giao công nghệ - Tạp chí KH&CN Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVzF4MEJtMnlvTXY4S29ocWZNaTRxempqMWdOdkFrUjJoZlQ1WTFXSFAzcDR0ZE9zZ1F6cFd6UUc5U3lVNTg5VVVua2d1TlFpbDRMcmtkem5ZcnVZRmdhZW1iTURYV2Z1eW1xMlNaMjBSM3ZkS0NxdXU5cHlyd0pDMnRNZlJsMmpYanc5RUJJLURIOUVFRTBkWm9DVnpHOXUzNEdtclB2TFFieVFkVlA5aTBITnVWX3U1Q0l5UHpHVjF4NDE2aFpVTlRKdTQtRDNjU2xpT2VzeGhERmd5WEZuWVZOaEZwUFJDcVhUS0lCOA?oc=5",
+      "source": "Tạp chí KH&CN Việt Nam",
+      "published": "2026-12-08T09:25:01+00:00",
+      "summary": "Vinachem ký kết thỏa thuận hợp tác với Trường Đại học Công nghiệp Việt Trì về đào tạo, nghiên cứu khoa học và chuyển giao công nghệ Tạp chí KH&CN Việt Nam",
+      "topic": "science"
     },
     {
       "id": "8195ebe03c5fffc0d390",
@@ -268,6 +626,15 @@
       "topic": "ai"
     },
     {
+      "id": "5a53f84414caed4c4d68",
+      "title": "83% Lao Động Việt Sử Dụng AI, Áp Lực Công Việc Tăng - VnBusiness",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjRHTGJEaERsWm9IeVNvWFdGNkVTam9wMUVLTGdtSUNXdjZRNEZmLWdHZkk5VnNkU1hLNXFrWnBacTVJVTB0UEs2QUw0ZldnTXRJdWZRQ2tWdkhkc2ZwZW5XZEUxWGZvTkt6Q1hCWjZ5OW90LUh1eElJOUFyTGtDVnBGbw?oc=5",
+      "source": "VnBusiness",
+      "published": "2026-12-08T08:27:10+00:00",
+      "summary": "83% Lao Động Việt Sử Dụng AI, Áp Lực Công Việc Tăng VnBusiness",
+      "topic": "ai"
+    },
+    {
       "id": "174cfe9226ba50e12e1d",
       "title": "Một cú nhấp chuột, bao nhiêu rủi ro? Sinh viên NTTU cần biết điều này - Trường Đại học Nguyễn Tất Thành",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ0MxaWQzU2MxUVNrQ2p5SkJmLUtrUDVXbmhFRVEyM0tBaksxRG1TOHNmWVVVTzctcUpIaVVhV3VQbm5peEVRbG9xRkl4aXUzVE1hcmFabGRETGlKeEhaeFJsTmJVRW9kSjRjOGkxaFZZLWNQcGJkTkFRUlh6OFZyZ3EyeGRWeGpKVVZYU3lSRVM?oc=5",
@@ -295,6 +662,15 @@
       "topic": "ai"
     },
     {
+      "id": "c1a127cdca7ac7994365",
+      "title": "Đưa Việt Nam trở thành cửa ngõ kết nối các hệ sinh thái xuyên biên giới - Baodautu.vn",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUpCRlRrMmRFSGFaX3Fsem4xb1RjWVY0Z0lkYlZmUU81bWZ3SkpzQ204UkpFNUp0OEVVRFNHZG0zdmkzeTVMQ1VNRkZIQi0yb1ROczc2NkNiSXh5dl9XdjZTcFdVWTFYd2ZkaTlWd19NRTU1VTd2cWRkYktyY3l3eFlSZnhUTW1tdWFXTmFFb1RuZE9URDRrWXZ1MHFyZDRTSXIzMFdRUQ?oc=5",
+      "source": "Baodautu.vn",
+      "published": "2026-12-08T07:59:00+00:00",
+      "summary": "Đưa Việt Nam trở thành cửa ngõ kết nối các hệ sinh thái xuyên biên giới Baodautu.vn",
+      "topic": "science"
+    },
+    {
       "id": "c75395ad413de900f34c",
       "title": "APEC 2027: Cơ hội hợp tác về AI và việc làm - VOV1",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ3YxYzFFZWZucUtvRXRTQmlIcE9jTzFNYWxKM3FQa2ExWkVXQWhQcERGM3l3SGdqTEpCUmp6ZzlpeUlhY0FjMDVQQlhtVURkNEM5RFlYa3l6MlJJTXNkZmVaNUhrTnUzV0RpcnYwX3RvY3B0cTgwNk1reHctTWFPamE5T0xxUEN2am5JLUdFQl9QQkcwSk9sQUtnZ09jeFlZTk16MDBvZHIxeFRmUkYtdg?oc=5",
@@ -304,13 +680,22 @@
       "topic": "ai"
     },
     {
-      "id": "b4bcf290feda15b363c0",
-      "title": "Tập đoàn thực phẩm lớn nhất thế giới điều tra nghi vấn tấn công mạng - Tạp chí An ninh mạng Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjZ6Z2VyR1l1U051cTBkTFltbWZSdjc0YjY4NVA5WExwRkNTQ0dUY0IyODVrNkdfbGJvaVpOSHowVVE1b2xDVHBvOW9fTXN3c1J5WWxXb2cycG00OFhPYmVBUUtJaWl4MnVIenE0amRLQTRZZ3NySTY2S3BZOFFhVU1OOUtOcllSbTJMN1o2cEtNVlA5VTJaNmR4MW0?oc=5",
-      "source": "Tạp chí An ninh mạng Việt Nam",
-      "published": "2026-12-08T07:27:40+00:00",
-      "summary": "Tập đoàn thực phẩm lớn nhất thế giới điều tra nghi vấn tấn công mạng Tạp chí An ninh mạng Việt Nam",
-      "topic": "security"
+      "id": "a2998aedb9a5d55da984",
+      "title": "Vinachem và Đại học Công nghiệp Việt Trì hợp tác đào tạo, nghiên cứu khoa học và chuyển giao công nghệ - Thuonghieucongluan.com.vn",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGVWX081N3NDMU9RWXk1ZjNMeXFJTnllcXFIdWU4a2gyTXJZVDA2dEZxWDhZbnhtdFBLdnFtVk0zSWxXNDhMTWFuLWdzUFh3dzZCUEotUTM2VVlzdkNmOG5faUNDYWJrbTFraEJLbmwydF9EZGp4YlRhSVNyUFZaUWNnRTAxVXgwSk93SE9JeXRGSFhCc2hvRXVWUVRTcUE2UG1WTXNhYnlMNTllTTAybFpvQXJSVTAzQTNqNFdiZDNOdXJpbkd4YTBrRU1hN1BFVlRqcEoyby1hSE1uWC1NaUd3?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "published": "2026-12-08T07:43:22+00:00",
+      "summary": "Vinachem và Đại học Công nghiệp Việt Trì hợp tác đào tạo, nghiên cứu khoa học và chuyển giao công nghệ Thuonghieucongluan.com.vn",
+      "topic": "science"
+    },
+    {
+      "id": "d48e59b6c54e692d8a50",
+      "title": "Nhà khoa học mang “ống nghe tương lai” đến VinFuture 2026: Việt Nam làm được ô tô điện thì cũng làm được chip y tế - Báo Thanh Hóa",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUTl4LV9JYXAwSEJBanBhR3pOQXlWNDRUaU5FUkZpUjN6NEt2QXk0akliSlNFM3BlN0prNGRZUFNKOXR6QmJyMmRUSlpmOGZPQ0l5VjlrVDVNWWpPelpSVHEyVGlHTmpDX3VaSlZkZzBoQTRCR2FDUzg5WmVGUDRXVVNjbmNuSDhHRnVXaXRkTGhVbEpNTmVmeWZYR1Fzd3F4b3lqWENPZGVLNmJheVA2azU1U2g3blpZemZMLVM3dE9mT05rVW5PV3Z0N3ktTk1yODFReng5NlNwZTRFVnc?oc=5",
+      "source": "Báo Thanh Hóa",
+      "published": "2026-12-08T07:29:00+00:00",
+      "summary": "Nhà khoa học mang “ống nghe tương lai” đến VinFuture 2026: Việt Nam làm được ô tô điện thì cũng làm được chip y tế Báo Thanh Hóa",
+      "topic": "science"
     },
     {
       "id": "94006f2ead0ed3142761",
@@ -365,6 +750,24 @@
       "published": "2026-12-08T07:04:45+00:00",
       "summary": "Ứng dụng AI tại Việt Nam vượt xa mức trung bình toàn cầu VnEconomy",
       "topic": "ai"
+    },
+    {
+      "id": "b81cfb5869be800617f5",
+      "title": "Vui App (Nano Technologies Việt Nam) chính thức nhận chứng nhận doanh nghiệp khoa học và công nghệ - Báo Pháp Luật Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0J1NGxKdnp6eDhZM0RtcnNGQjY0WEJyTlhMeXVtdlpSQlhxUDlyQUpqS21UVGZjSTVac2c0ekEwQXNWeFUtQzlVMTdhUmFjbUN5Y2tEVHY3bDBhOGZodlJocmZWcVVIOUc0UXNua2UyWUk3WkZrUW1fWTVWclA0b252eEN4Sk5CTzRvaUVVZzFMMklZSnBSaDJ5U2puSnlrWFRFQnZjbWYzbFdtNF9YYlJtWkpIR2tFQTlxLXc4NkJBZw?oc=5",
+      "source": "Báo Pháp Luật Việt Nam",
+      "published": "2026-12-08T07:00:00+00:00",
+      "summary": "Vui App (Nano Technologies Việt Nam) chính thức nhận chứng nhận doanh nghiệp khoa học và công nghệ Báo Pháp Luật Việt Nam",
+      "topic": "science"
+    },
+    {
+      "id": "56d57ec9c8bc4300753e",
+      "title": "Phòng An ninh mạng, Công an tỉnh Hưng Yên phối hợp Công an xã Long Hưng, Công an tỉnh Hưng Yên và Trường THPT Hưng Nhân Trường THPT Hưng Nhân tích cực hưởng ứng Chiến dịch “Không Một Mình” năm 2026 - Công an Hưng Yên",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX0FtdGp3OVVxQUFZQmdIaS15a05oRF9JRFZKU05OZDQ1bXF0STJ0Y2VMdWhvRjdsZkRIUkU3NWFWLVlNaWthWXZXUnlrUExnQVhLSXlTdTc5a25jbDZMc0Y2MDlZS1JfV0Q4VlR3a3RXbzdQb3ZPZHZZYUhtbk4zNVhIcnJtZXBtSWlYVC1XLVV4R3k1SXVwSTM2ZXBMdThWM3JnTzk5OHdyQkVyUkZYc0t5cXhKZ0pCdEVVSmgtZ1MzX2ZCZjVLRXBsR2xOQmN2cUxFcEc4di1IVVk?oc=5",
+      "source": "Công an Hưng Yên",
+      "published": "2026-12-08T06:53:56+00:00",
+      "summary": "Phòng An ninh mạng, Công an tỉnh Hưng Yên phối hợp Công an xã Long Hưng, Công an tỉnh Hưng Yên và Trường THPT Hưng Nhân Trường THPT Hưng Nhân tích cực hưởng ứng Chiến dịch “Không Một Mình” năm 2026 Công an Hưng Yên",
+      "topic": "security"
     },
     {
       "id": "0771488eb7a810e8b06d",
@@ -466,6 +869,15 @@
       "topic": "security"
     },
     {
+      "id": "1f2d44886bfb8178092b",
+      "title": "Để người lao động không đứng ngoài những lợi ích từ AI - Tạp chí Kinh tế - Tài chính Online",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaTg5Y2p3M3Z6bWVoTXhuZFdRb2ppeFNvQlphLUFYN3JnQ1JwaUFzMTItTG56MHZ5ZTFTUFZGQ0ZGSEhzTnVNOUx6S2lqVDFFSDZKTEppWTZpS1dXLWtKclRKbklpd1VKd1NkOW40TzR4Zy1yMHJGZi1EYU5idVBtbmdkQWJ4cDM0d2oxZFlvNFhIeE4yMU1BakRzRmpDb01QZ2UxZTNDM3E?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "published": "2026-12-08T04:26:57+00:00",
+      "summary": "Để người lao động không đứng ngoài những lợi ích từ AI Tạp chí Kinh tế - Tài chính Online",
+      "topic": "ai"
+    },
+    {
       "id": "699213741e802edac486",
       "title": "Trí tuệ nhân tạo: Meta thúc đẩy làn sóng tác nhân AI tại châu Âu - Báo Tin tức và Dân tộc - TTXVN",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGRFMnBwV1hTYmdTQS1IOTdsZUExTFk5QjhFcDNKbVVvTEZHY3Jldm1Ya2FqdWdRS3p1SGpCcldDYnlpaXBod0RGdkVRLWE2cWh6RkRZaUpmUVUzbVZucEtMcDNRU0d2endDQWxnNGVtUGFZM0pqQ2NfRk94R3ZhTW1zMTNxYWtiQ3VLMTliS09qcUFBYVc4TndYSnl5ZmZVcTI4?oc=5",
@@ -526,6 +938,24 @@
       "source": "Báo Nhân Dân điện tử",
       "published": "2026-12-08T02:35:18+00:00",
       "summary": "Vi phạm trong công nghiệp công nghệ số có thể bị phạt tới 200 triệu đồng Báo Nhân Dân điện tử",
+      "topic": "science"
+    },
+    {
+      "id": "10e3daafb727273f0911",
+      "title": "Công nghiệp quốc phòng: Đưa công nghệ Việt Nam từ nghiên cứu vào thực tiễn - Thông tấn xã Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVJOaVBILUd0d3o0NndCTG5yMFAweTBVS0VTMWpnTTZBakxzNWlBSTh3TnFkR295c0EtX20tQlQ0Z3QwdU1lUkw4czNKUmF1aENHZ0M3NWNzWTlPdUxkVmFUaHg4QWwwbnhMUzRBY3N2YzFkMnJzTC0tR2Z5dzRMb0l3VFRRek1LSnB6WXg2TGRNT0lCUGFXTDRZbDY0TEowSUhhc2NmYkxyaVE?oc=5",
+      "source": "Thông tấn xã Việt Nam",
+      "published": "2026-12-08T02:18:15+00:00",
+      "summary": "Công nghiệp quốc phòng: Đưa công nghệ Việt Nam từ nghiên cứu vào thực tiễn Thông tấn xã Việt Nam",
+      "topic": "science"
+    },
+    {
+      "id": "0c4475734532fa7c7ac1",
+      "title": "Giải thưởng Khoa học công nghệ Quả Cầu Vàng 2026: Những “vận động viên siêu bền” trong phòng thí nghiệm - Tập Đoàn Nước Giải Khát Tân Hiệp Phát",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSdG9kbnZneUU1R2FMYi1SeWFMeEZTa1dxNUQ4LUlOcVhWR2RjNzcweU5DTlEwZGpBMnpKbXotX01lc1lxSER3Q2xTRUtSUDRuWXl0c1R6Q1ppeVRrdDZfcElHNlAzeFhzaUZqNmRsQVYydzBWWUdLMTJIeUktTDhQemR0dzAxZ25tOGN0eXF6clAtR2RubHM0Tld6TEZLZkNWUUEzMTRPajlwc2Y1MERGTV9WLURCbHhrbVNFUFFiZ9IBxwFBVV95cUxNRjJtNlZYYUY5WElEQjdUVndkbmtLNXh5dFp2ZUZfc0lHOUM5M3duMmRMbmRuV3pvRENJUE5WT3BzVkxWX1FOZVQxRDNLLWdYRXpUekNRRUJ0RkRmaDJLOFlCR1VVLUotenM2c2hHN003R3l5NDR3cHNNaTgxN0hUVmk0MWlqSjh4U1NWVE5kSTBYajVBWG11NktQdlNpV2FscHk1QzVDemo0a3VXRDFBUW0yTVdGV2NZbGFMdXBsR21sVzJ5aWVz?oc=5",
+      "source": "Tập Đoàn Nước Giải Khát Tân Hiệp Phát",
+      "published": "2026-12-08T02:11:15+00:00",
+      "summary": "Giải thưởng Khoa học công nghệ Quả Cầu Vàng 2026: Những “vận động viên siêu bền” trong phòng thí nghiệm Tập Đoàn Nước Giải Khát Tân Hiệp Phát",
       "topic": "science"
     },
     {
@@ -643,6 +1073,15 @@
       "source": "Báo Nghệ An",
       "published": "2026-12-08T00:23:01+00:00",
       "summary": "Android malware impersonates 182 banks, using AI to find wealthy individuals. Báo Nghệ An",
+      "topic": "ai"
+    },
+    {
+      "id": "02589fe4e6d59234ee1c",
+      "title": "Phim điện ảnh bằng AI đầu tiên của Việt Nam - Báo Tiền Phong",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHNzcXhQbVQzcUg1X3BBQzRzdmNzLXZIVG5WTlU2NkxZR3kta0ZyeHZmOXVKeUI4bExHTWx2QkVlSGRVdUNySGsyOVlxXy0wRENERThPaGEyQVJ4Wk5xazVSNm9rNFZMMExvRXFFTzhnMDFEaEVNcy10S25kYnZOTEFscVcwRFk?oc=5",
+      "source": "Báo Tiền Phong",
+      "published": "2026-12-07T23:36:49+00:00",
+      "summary": "Phim điện ảnh bằng AI đầu tiên của Việt Nam Báo Tiền Phong",
       "topic": "ai"
     },
     {
@@ -1222,6 +1661,15 @@
       "topic": "ai"
     },
     {
+      "id": "299be736515276c8d689",
+      "title": "Bộ trưởng Vũ Hải Quân: Khoa học tiên phong phụng sự nhân loại - dangcongsan.vn",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS3A1ZE83ZW1aUEh3SjN4LXpZQW0xcHBRWUxVbVZDOEp4UGY3OG5HWW5MZ2gwYXR2YWxZaWJIdEt4VjBTYU5Bb3ZwM1I3WHhPNzVNcjBXRjNqSm9GdFMzQ2RTTXNRWENxbzRrMlJNcnM1N0tyVVpHMmQ1VEVfUGdzaFZuempiWjcxckstck5QMGxRX1BCNjlNdklmWm1UbjlvaDRhMkJLZVh3UldFeHFRSGJ3NjhiQUZoeERzbHFVRTh4Zw?oc=5",
+      "source": "dangcongsan.vn",
+      "published": "2026-12-07T08:47:03+00:00",
+      "summary": "Bộ trưởng Vũ Hải Quân: Khoa học tiên phong phụng sự nhân loại dangcongsan.vn",
+      "topic": "science"
+    },
+    {
       "id": "ce67d705a19bd2b0d810",
       "title": "Học sinh Việt Nam giành 7 giải nhất tại cuộc thi Robotics và AI quốc tế - baochinhphu.vn",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbktqZXptMXRWYjltWkptUDhxVy04RUZLeU4wWDZ0cGo5VTk0N2FnUU0xRkY0eFVueUV0Y1ZwZXlpYmFaSnJsU25QRGd6aXd3di12TFluajJyUkpOVHJsZ2ZmMnQ1OE5XNnJkaXh2R01SNjgyeE1CRzB5Uml2d0M0RV94Vm9LS3F4VWx4OFNYQ04wc1dWSzBJc0xDbWczVHhJZzRDQ1JQZ0JqSEVCZmZsUzVYSlhfZW9v?oc=5",
@@ -1267,6 +1715,24 @@
       "topic": "security"
     },
     {
+      "id": "3a766c3ad90f504de1b4",
+      "title": "Ban chỉ đạo An ninh mạng quốc gia họp phiên thường kỳ thứ 2 năm 2026 - Công an thành phố Đồng Nai",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQRk5BS0Y4TG5acG52bnUxdWhENzk2YnBUNk9IbkNFXzVnc2pDVEdRUk5oN0d3dmJRekE3aEtzXy1FS004NGZRa2g1N1hLRzFRX1E1Mi11MjM2RnJFTWhqVnYzdF9TZjNHTTYzcTc4MVhUcWhGbTZmOHNzQWdENlU?oc=5",
+      "source": "Công an thành phố Đồng Nai",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "Ban chỉ đạo An ninh mạng quốc gia họp phiên thường kỳ thứ 2 năm 2026 Công an thành phố Đồng Nai",
+      "topic": "security"
+    },
+    {
+      "id": "d2f68612bb7c7a8eaec1",
+      "title": "OpenAI đưa trợ lý AI Dots đến cửa hàng trải nghiệm ở Seoul - Báo Tin tức và Dân tộc - TTXVN",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX19ERWFhNmsxNkNzdXR0TzZmOE9zVTRPR1JYNExVM2tlcTFnNzVRdjlOVjdWTGNLM1cxM1hLWGdlTWt0Zzd0b3owakM0LWp0X0xDWlZUZEdEOGxaeEgwTXZ6eUgyR1REMHpxMEF6TWFyemZXbkRBRmRxVEZSRzFZSWIyOWFsNFVZdi1OV0RGMmp6Z1haX0lrVzZBMFo?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "published": "2026-12-07T07:58:39+00:00",
+      "summary": "OpenAI đưa trợ lý AI Dots đến cửa hàng trải nghiệm ở Seoul Báo Tin tức và Dân tộc - TTXVN",
+      "topic": "ai"
+    },
+    {
       "id": "98213d4f7f5dd7d8da8c",
       "title": "Học sinh Việt Nam giành 26 giải chính cuộc thi AI tại Trung Quốc - Báo VietNamNet",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0RCdXZZUWc5eE5vVFp1RHl1ZGFZMUM3TGhCNW55a29TaENwaHo2cHd3dG82OGZXX0tnWi1uLW84V0kxTEQ2OHk1WmN5QnpKcUI0YUZRRzQwQUxueTIyTkNIVnhzVERINmRUbGNfWFloc09laFFRX3EwUUtCMDN0V3ZnbmhQOWp5eURGQ3p2U3ZIc2N0b3pRanpzWGVXTFdN?oc=5",
@@ -1310,6 +1776,24 @@
       "published": "2026-12-07T07:47:01+00:00",
       "summary": "Ứng dụng AI trong chẩn đoán hình ảnh và quản lý bệnh án Tạp chí KH&CN Việt Nam",
       "topic": "ai"
+    },
+    {
+      "id": "c968eadba1a9c547e075",
+      "title": "Giữ vững an ninh quốc gia, bảo đảm trật tự an toàn xã hội mang tính bao trùm với chiều sâu, chất lượng và hiệu quả - Học viện Cảnh sát nhân dân",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXd2bmFOZlhpUXo0UktFX3Z0V0hzbnVwLWlvNnVfSWV6dElFNUUxSm1sZGNDWGpPR2l5amVSajE3cVRfQk1PT2VzY0lzeEVsT3NrNk9wMmZLMWwxVkotMzNFN2ktaGhaRmFtM3JTTk1UcDNRTUp4NkZ5SGVyMzZlSFVXZEFrUjNkSUY1anU2eVI3QUdLczJnbl9OOHJqNnRicVJ0TnAzVUFNcVdzRm04czJLM0hfdTNWM29VSzNpSUtCNFNiQU1mLThsZw?oc=5",
+      "source": "Học viện Cảnh sát nhân dân",
+      "published": "2026-12-07T07:40:00+00:00",
+      "summary": "Giữ vững an ninh quốc gia, bảo đảm trật tự an toàn xã hội mang tính bao trùm với chiều sâu, chất lượng và hiệu quả Học viện Cảnh sát nhân dân",
+      "topic": "security"
+    },
+    {
+      "id": "bbaa2e0dbd287777e419",
+      "title": "Giữ vững an ninh quốc gia, bảo đảm trật tự an toàn xã hội mang tính bao trùm với chiều sâu, chất lượng và hiệu quả - Công an Hưng Yên",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2ZtVWJ6QVRmYWVjLWpfbHdTU3RqSFhTaUQzREI1Ym80cW1PQWxfcWxQV0JFTkMzamo3TWxJLUZqRUg3ZFNfYVlXaS1jX0p0WTJLRE9NQ1FsajFta2o5akFoa0pnSW1YMUk0NGVaZUl2SEVUR01tQXJHMDlsS0R5MF8yQ1FvT2hZSVUwSUNiVnRBMVFaenZ4anZxcGdiZlU1YTBDcmY5V1Z2YTZDN2JUM2stNHdjREJzZ1lfQmVuMzFFQ2I2cjhoSzczZzE4SlB4V2pJbzk4YkRmYjg?oc=5",
+      "source": "Công an Hưng Yên",
+      "published": "2026-12-07T07:14:58+00:00",
+      "summary": "Giữ vững an ninh quốc gia, bảo đảm trật tự an toàn xã hội mang tính bao trùm với chiều sâu, chất lượng và hiệu quả Công an Hưng Yên",
+      "topic": "security"
     },
     {
       "id": "3436144e3a0ebc62abd2",
@@ -1591,6 +2075,15 @@
       "topic": "robot"
     },
     {
+      "id": "baa9dbe9c4a47f0cac40",
+      "title": "Nghị quyết 23: Kết nối trí thức Việt Nam tại Nhật Bản thúc đẩy hợp tác khoa học, công nghệ và đổi mới sáng tạo - Thông tấn xã Việt Nam (TTXVN)",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOS2ZIRm1Tb0ZaU2VFOFI5NHVrbFo2Q0pGcnVyalBQU0J1SzllTHdqVy1lUW5tRWM1RXJpMDF4Zy1nLWNObW9kdGVzbFVYX2gyS09vczNQa2Zmd29UQk11d2FoaUtGQWVQRHk0R21XbTVYUHR3Y2RsSkhBZnM5ek9icXdka0doOTJHd3locnpNdnVlbnc2T3lOcWh1RWpjSllYYm5Ga2FMWlgyWlJzYTU5b3JScXJtVFowbFpSeEsyQnU3SXFvZ3VSMEVZY1psNnJLeDE5Z2phcDB1QzdQSzNYT2YzYjFGWkp5dnNrX3BFMzZzR3pEMHc?oc=5",
+      "source": "Thông tấn xã Việt Nam (TTXVN)",
+      "published": "2026-12-07T00:59:57+00:00",
+      "summary": "Nghị quyết 23: Kết nối trí thức Việt Nam tại Nhật Bản thúc đẩy hợp tác khoa học, công nghệ và đổi mới sáng tạo Thông tấn xã Việt Nam (TTXVN)",
+      "topic": "science"
+    },
+    {
       "id": "3da27dbd02ecd9e8d3f6",
       "title": "Đưa trí tuệ nhân tạo vào hỗ trợ xây dựng bài giảng chính trị - Báo Biên phòng",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1VKa3h6UDVQazhvMkVxV0hIeWNYd29aUDdYaHh4SGVGcGhRRVBOZ05qa3cwektjOXR2NkpsTHU3ZGgwT0w4MDd2WTU1QXV1cFNGZ1ppd2RlbXNNcFMwMjhuWjYwalNkZEl6MjQtX0lOM2F1S2FaRW5XYlRkNV9GZUFtdTFQbHd1YzdWYVRZbmJPUTZQbWRRczV0elBGQS1hREJ1ZlhQcmc?oc=5",
@@ -1843,15 +2336,6 @@
       "topic": "science"
     },
     {
-      "id": "7d3e775af48a7a8a90e3",
-      "title": "Bộ trưởng Khoa học và Công nghệ lý giải 'Việt Nam đã làm chủ công nghệ lõi gì?' - Baolangson.vn",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeW9nazVlR3Rlc2U1bm1KNURHZnNmMnBaOWxkYUFjbUFSNGxobXk1RE5uSGhRWXkydWxRQXpxTDdBcnpCMnZMekR5MmZpRkNGRUg1U2hQSTlzMWh4UmVxV29GY1lJSHVKX1N4OXpSMEprVHpzRmc4V2hHZDNsemNmWFEyczdndTk0X0xrSTVCdlVyc1Rab2o2MWNBRnpOMG01aUdDQ1d0eTRETjlJNV9RVQ?oc=5",
-      "source": "Baolangson.vn",
-      "published": "2026-12-06T13:36:52+00:00",
-      "summary": "Bộ trưởng Khoa học và Công nghệ lý giải 'Việt Nam đã làm chủ công nghệ lõi gì?' Baolangson.vn",
-      "topic": "science"
-    },
-    {
       "id": "be3a7c31a13c95a1f16f",
       "title": "Ứng dụng AI trong doanh nghiệp Việt Nam: Quản trị là yếu tố quyết định hiệu quả - Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlA0WDdQSmRHRUVIckVMTHR2QUhraEVpWjlabE5yejFicXozVEV0TF9Ja09OR29SX3RQeElDTEx2NUhiUXBnc1otdWdtRmlGTlMxVlU2ZmxNT2hNaF9KR3Q0a0JCUlJNdFVsMXB2ZFkzTkRMaUlUQ0c0bUI2OG5PUmptQVhONlNzbHlTVWR3NnhDTEpnUWJDRjViRWNsVGwweDEw?oc=5",
@@ -1940,6 +2424,15 @@
       "published": "2026-12-06T12:21:07+00:00",
       "summary": "Seoul phát triển robot tích hợp AI dọn tuyết tại vỉa hè và ngõ nhỏ Báo Thế giới và Việt Nam",
       "topic": "robot"
+    },
+    {
+      "id": "c314f5f100ed4f77bc28",
+      "title": "Quảng Ninh: Cảnh báo thủ đoạn ứng dụng AI lừa đảo mua sắm trực tuyến dịp cuối năm - Thuonghieucongluan.com.vn",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVElidE05ZzI2MVczbGpERngxd2JjdE9QNFE5UEJ2Vy0wQ2hkMEh0cm0xbWtUWmJwX3lpOWVlN2Jpd1Y2b2xQSVZtckEycmpwTmUtRy0zMUxVV1d6OExUQTk4M1E0NWtSdGt5OHRmZzRGSFI5X0FQTUlCMXVISjRrdHIza0IycXdDelRiZC1JSWp5eVZaT2tGRWl5ckhQbVpmcDFVbmxNRWtIWHlMTzJnWDhyTjdjOFp4c0tKcDd0RG1HWWdRTVE?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "published": "2026-12-06T11:41:00+00:00",
+      "summary": "Quảng Ninh: Cảnh báo thủ đoạn ứng dụng AI lừa đảo mua sắm trực tuyến dịp cuối năm Thuonghieucongluan.com.vn",
+      "topic": "ai"
     },
     {
       "id": "1bb2ff86b70bfea064cd",
@@ -2104,15 +2597,6 @@
       "topic": "security"
     },
     {
-      "id": "3a766c3ad90f504de1b4",
-      "title": "Ban chỉ đạo An ninh mạng quốc gia họp phiên thường kỳ thứ 2 năm 2026 - Công an thành phố Đồng Nai",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQRk5BS0Y4TG5acG52bnUxdWhENzk2YnBUNk9IbkNFXzVnc2pDVEdRUk5oN0d3dmJRekE3aEtzXy1FS004NGZRa2g1N1hLRzFRX1E1Mi11MjM2RnJFTWhqVnYzdF9TZjNHTTYzcTc4MVhUcWhGbTZmOHNzQWdENlU?oc=5",
-      "source": "Công an thành phố Đồng Nai",
-      "published": "2026-12-06T08:00:00+00:00",
-      "summary": "Ban chỉ đạo An ninh mạng quốc gia họp phiên thường kỳ thứ 2 năm 2026 Công an thành phố Đồng Nai",
-      "topic": "security"
-    },
-    {
       "id": "5cc83c3b6e8edb3e8db0",
       "title": "Ba giải pháp AI của người Việt tranh giải thưởng 1 triệu USD - Laodong.vn",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRU1ISjJDY2xGX2VBdXcwbFlQSGZzMzQzNGR6NHI4dmNVQ2VZb0piMnJ6OHNtVGx2WF9qb1p4b05VREt2TDg0VjBVTHoxdXpESFNMZjNBMFJwSFFvX2JDeEc2UjRyOHE1N0w0ekswcFYzeDJvR1RSQzl1TTdXZDdJamVVeWFXb2tmSFhXMTgzUVFzVmp5cTY2ejhUWTJJVkxHTWZr?oc=5",
@@ -2137,6 +2621,15 @@
       "source": "Vietnam.vn",
       "published": "2026-12-06T06:51:57+00:00",
       "summary": "Ha Tinh develops an ecosystem of natural products and traditional medicinal herbs through science and technology and digital transformation. Vietnam.vn",
+      "topic": "science"
+    },
+    {
+      "id": "4ae52fc0e02596f9af77",
+      "title": "Hanoi University of Science and Technology and Thach That High School lead the Hanoi Young Innovators Competition 2026. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY05DeHN4Qmwzc2JURjExRl9LUFM2TnJuc1NPTGR6U0FCaTY1Vm9DM2dEUGtSUXZHQTJYN0NFVENtTU05NjJvejI0bVFQN3dHQXE5LU1jNWRNQWx3MF9QOE96Ri1aZ2F5Rk5ONlEyT0VxVHViWjVJWEg0S0g2eFlUS2FXZEpCX0NmQlZjYmc5S2Ztd2o2djRxVTVPeHpTb3VDcGxFd1FuZ29hT0dPRjA2Mg?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-06T06:16:23+00:00",
+      "summary": "Hanoi University of Science and Technology and Thach That High School lead the Hanoi Young Innovators Competition 2026. Vietnam.vn",
       "topic": "science"
     },
     {
@@ -2327,6 +2820,15 @@
       "published": "2026-12-06T02:00:35+00:00",
       "summary": "Cơ quan Công đoàn Khoa học và Công nghệ Việt Nam đánh giá chất lượng tập thể, cán bộ Laodong.vn",
       "topic": "science"
+    },
+    {
+      "id": "e759b24177c38c0a4678",
+      "title": "Adopt AI 2026: Đưa trí tuệ nhân tạo từ thử nghiệm vào vận hành thực chất - HueNgayNay",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NU2lsRzg0a0RmTG01aGJBUlcxOFlrUjVTVmJyZlpfMTVISEk0ZXZzV3ZqbmVNd19XSmNaZVV2OWxyT0sxNVk5Mzc5RFVSZkpvTWJPRl9n0gFWQVVfeXFMT01TaWxHODRrRGZMbTVoYkFSVzE4WWtSNVNWYnJmWl8xNUhISTRldnNXdmpuZU13X1dKY1plVXY5bHJPSzE1WTkzNzlEVVJmSm9NYk9GX2c?oc=5",
+      "source": "HueNgayNay",
+      "published": "2026-12-06T01:49:17+00:00",
+      "summary": "Adopt AI 2026: Đưa trí tuệ nhân tạo từ thử nghiệm vào vận hành thực chất HueNgayNay",
+      "topic": "ai"
     },
     {
       "id": "b653ad91c4c27c684cb5",
@@ -2597,6 +3099,15 @@
       "published": "2026-12-05T10:32:59+00:00",
       "summary": "Trung tâm 286 tổ chức hội thảo khoa học về an ninh mạng Báo Đại Đoàn Kết",
       "topic": "security"
+    },
+    {
+      "id": "129a611bd11c02db2ef3",
+      "title": "Các Chủ nhân Giải thưởng VinFuture trao ngọn lửa khoa học cho thế hệ kế cận - Báo Nhân Dân điện tử",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2l0Y2dQN2xSaTUzbTJYVHV1N1hvSS1YQk9PSHhwUTdZQVozalBjZEc4anJDWnF2QVdRSG41NzZSUzRlVVdNd09rTDV6OWNvdk1Vd2RrMkxOOXBKNEVHXzR3TXlQMk5wN3djUWlPOWhTQVQ3OGRyRFFUMGRiV1NvdWVsQkNrY3hsVU53ZHctZnlhdWdLcllJTENydzVkM2F2ZDY1ZFVTY1ZBbzdwYnBkYw?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "published": "2026-12-05T10:11:43+00:00",
+      "summary": "Các Chủ nhân Giải thưởng VinFuture trao ngọn lửa khoa học cho thế hệ kế cận Báo Nhân Dân điện tử",
+      "topic": "science"
     },
     {
       "id": "16a7044acf2502030704",
@@ -2920,7 +3431,7 @@
       "source": "CafeF",
       "published": "2026-12-05T05:00:00+00:00",
       "summary": "Gần 56% doanh nghiệp Việt chưa định ứng dụng AI: Nhà khoa học VinFuture hiến kế thu hẹp khoảng cách số CafeF",
-      "topic": "ai"
+      "topic": "science"
     },
     {
       "id": "42201bf73dccb1b2ebe0",
@@ -3155,6 +3666,15 @@
       "published": "2026-12-05T02:00:00+00:00",
       "summary": "'Cơn địa chấn' đe dọa đánh sập lá chắn bảo mật Internet VnExpress",
       "topic": "security"
+    },
+    {
+      "id": "b64cbf073da4783ce682",
+      "title": "Đưa Việt Nam đến với Đại học Tài chính lớn nhất nước Nga - Báo Tin tức và Dân tộc - TTXVN",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZE4yeWlyZW41SXJBcHZjSFZwdXB1TENZYThZY1hLMGZSQzdrQS1nNC1kX3RSMHZKZ2o4UDBvZW9KMjZ5WXdpaDFEWUV5WHgxSnkyN2hjcU1Dal9jRTc5QkFuVUd0bjdEN2pCc0NDRm9HbkpsZHphUjlST3JNbktRVTNkWTVhbUtBUHNNc1BLM2p2TWlub2pVTzdR?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "published": "2026-12-05T01:57:10+00:00",
+      "summary": "Đưa Việt Nam đến với Đại học Tài chính lớn nhất nước Nga Báo Tin tức và Dân tộc - TTXVN",
+      "topic": "science"
     },
     {
       "id": "edfd049f7725d23c0856",
@@ -3982,528 +4502,6 @@
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "published": "2026-12-04T10:46:45+00:00",
       "summary": "Ươm mầm tài năng công nghệ trong lĩnh vực kinh tế - tài chính Tạp chí Kinh tế - Tài chính Online",
-      "topic": "ai"
-    },
-    {
-      "id": "b4acdd9ed786d0d8b1c0",
-      "title": "The university included six problems from the Dung Quat Oil Refinery in its innovation competition. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQlZuMk8tVVZxeTRJNDh4Y1dIbWRZN2tPTXQ0cW4yUzZ2TjNwc0VmSzFXYVpUZmNRSVlwcGVzejZsS2tCVU9aOTNLZ1V6Ul93WE9EcGtqazZrcXBGczhaang4UlVSSHRkcEt0Z25TLWlPaHFCa2RRTWQ2RFc3cHJvV1haQllmWjZiUk9WUG5mNDJRU1JvQXprQWVVTWRpejZqbE0xMm01Njhhdw?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-04T10:43:27+00:00",
-      "summary": "The university included six problems from the Dung Quat Oil Refinery in its innovation competition. Vietnam.vn",
-      "topic": "science"
-    },
-    {
-      "id": "36d45a9df7a89a7954f4",
-      "title": "60 years of recognizing and celebrating achievements in mathematical research. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmlnQ055R2ZlWnFqZm9sWXEyN3JTckFLNVZqOFN6MFk4eVpvSDZyWTBkWkw0cVlfSW5Na004S3RmOHd6ekFfQUY5Qi1rVlNfM2kwY09uUlpkQTlzZGptVlJuS3dTRC1LWF9HbVJXX0sxdG9OYURsQm9RYzBvR1pQUWd1NUtVMEdtV3hzanlvN2ZMeHJVMDJ2Y293RGdDMURTcUE?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-04T10:29:24+00:00",
-      "summary": "60 years of recognizing and celebrating achievements in mathematical research. Vietnam.vn",
-      "topic": "science"
-    },
-    {
-      "id": "9334f405060179de5357",
-      "title": "Đại học Bách khoa Hà Nội hợp tác với AVES nghiên cứu, phát triển công nghệ xe điện - Báo Đại biểu Nhân dân",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0FQLVhoVU00cXl0SGNCZVhVQU80NUhEcnBEOW1lZC00ZDY3UGc3TnZkZmNCbGVuR01SZkVCcUk1ZncyQVdQSWFwQkgwWFdGMnhuRlVnWkFQcUtEYUZnU2lFT0xTUDE0cm9xY0VLNmI1cDY2c1NGOGJmNGlxb2lUR3hqV2tibkFMMVk2QWo3QmZ5LWVCUzg4TXE5SlpCU05lOUFaQXlKWDYxdF9yYVpBSVMya1VqTllKZFdpaXN3?oc=5",
-      "source": "Báo Đại biểu Nhân dân",
-      "published": "2026-12-04T10:24:01+00:00",
-      "summary": "Đại học Bách khoa Hà Nội hợp tác với AVES nghiên cứu, phát triển công nghệ xe điện Báo Đại biểu Nhân dân",
-      "topic": "science"
-    },
-    {
-      "id": "c25df486d01191ea8e0b",
-      "title": "Đà Nẵng tiếp nhận Bộ học liệu phục vụ phong trào 'Bình dân học vụ số' - baochinhphu.vn",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDBUWmJqWXNDOThncHFldk84TzQwRDdhR1l6OF9GcU9STGE0MHMwcTdrVk9DTWVzWTRkTkpTNHZ5QnNJMUMtNXFNWC1fUnNtbEVFQWZHWFo2d1Zvc2RSZ3ZmbjMxdUhWaEIxNXd5Vkh2eWZKMWdPbHhCNk1XZE5IQVlNLXpCT04tOWJEWGRMV3piMVB2emxVaVV5TzRfYmk3dWhhMzg0cEloRHIxVlFKMENsaw?oc=5",
-      "source": "baochinhphu.vn",
-      "published": "2026-12-04T10:12:00+00:00",
-      "summary": "Đà Nẵng tiếp nhận Bộ học liệu phục vụ phong trào 'Bình dân học vụ số' baochinhphu.vn",
-      "topic": "science"
-    },
-    {
-      "id": "90bb21784c30f1a8d72e",
-      "title": "Energy transition powered by AI. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12WjVkYkZWVTR0M3ZnckN1R2xRVGU0LTZQSW1OVVpzNzVWWEtWa05aXzBEeVNuWVpRdk5yRGsxOHdjOUVtNTdVOTF3a0o0OVlfWXlhU3l5VnBIWFJjdkdwMDNHM2owdw?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-04T10:11:25+00:00",
-      "summary": "Energy transition powered by AI. Vietnam.vn",
-      "topic": "science"
-    },
-    {
-      "id": "9749b3fc06254415b117",
-      "title": "Việt Nam và Hungary tăng cường hợp tác chuyển đổi số y tế và nghiên cứu dịch tễ học ung thư - Báo Nhân Dân điện tử",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFBabGl3bEwzNEIxTklBczdhQTNxTVFDWk9NYVhJbGtjYzdlYS1CUXlEb2xnZGkyTHNBQXpDN3NxRUszN1BVa05zR1ZxV2N1ZGV2cnM4eTlIVV9FRllwUG5fLVRyVkhuRkU5SEdZNDVPcExPNVRjWTQxODlqZVJqSjBiaVVNUUdTSklSQTlZTXU3b3FEbXJ0dzd1ZGdxWDJFNUpLcnV1UjRPT3ZKTUJZWkxtYnU1akVxNHNNb0JtRWZfVzZnSlE?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "published": "2026-12-04T10:10:01+00:00",
-      "summary": "Việt Nam và Hungary tăng cường hợp tác chuyển đổi số y tế và nghiên cứu dịch tễ học ung thư Báo Nhân Dân điện tử",
-      "topic": "science"
-    },
-    {
-      "id": "39d6614420bc807245a8",
-      "title": "Triển lãm Quốc phòng quốc tế Việt Nam lần thứ 3 năm 2026 - Cổng thông tin điện tử tỉnh An Giang",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTTFjMFItS3gySHZUOTlCQmxabmtjTGhNNUFxVV9zOXFrZjdJMmxHVzJiSlBqYlNVNEtUcEVtNGRwR0FUSi1UX2FNN1o2Y3lJTHMxRXZwcWdGZUtqcGE1d1BMVWwyV3JWQll3X1VxMWlWSVhwQW1EYkltclkxSGR5VTZocEJENElTNEF6UUhCdw?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh An Giang",
-      "published": "2026-12-04T10:09:29+00:00",
-      "summary": "Triển lãm Quốc phòng quốc tế Việt Nam lần thứ 3 năm 2026 Cổng thông tin điện tử tỉnh An Giang",
-      "topic": "science"
-    },
-    {
-      "id": "921fdb24e1650b80cb9c",
-      "title": "Bách khoa Hà Nội cùng AVES phát triển công nghệ xe điện - hust.edu.vn",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSWxmaVA0NlBSU0JDUUtyXzVsQ2xuTU9Edjc4Tzg1VjVCdjNaSGdLcmxITGVTMHl1MHQxM3hsaVlFX0RBR0FWRU1CTnhuT08xY21Od2hvcTVqR2xaWTNHbFJOcTZ1c2NjZXBEZm9mRVdzQTZtdTd2OEU0UkJGVkZ5MEVMTUNmcFBfUjhlejItMWFXLWFaNzZadndQV3NKQVVWVnhaYmNmZFhLZGRVMllNWk5Vdm91SGxMcTFB?oc=5",
-      "source": "hust.edu.vn",
-      "published": "2026-12-04T10:06:45+00:00",
-      "summary": "Bách khoa Hà Nội cùng AVES phát triển công nghệ xe điện hust.edu.vn",
-      "topic": "science"
-    },
-    {
-      "id": "1a7dc70cfcbe85a98d36",
-      "title": "Tạo nguồn bài, phát triển cộng đồng học thuật, nâng cao chất lượng công bố - Tạp chí KH&CN Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1ladUgwa01sTGctODAxc2JtNEtoNW1ranlUQllXeXdJVFByYm0wblRvM0xETk1ORC1HaGtZSzNiTUtVZVhfcmZMeEFjemlFUy1fYWtMcV8yaXRUYmNBZDE0Uk9CeDYtS1hha04yVjZLQlYxUV9NTHEwSllDeDAyMHNYQXI4eC16MFlOclNIbTZ0c0NPTHhiTkstV1NaNHRSU1E?oc=5",
-      "source": "Tạp chí KH&CN Việt Nam",
-      "published": "2026-12-04T10:06:01+00:00",
-      "summary": "Tạo nguồn bài, phát triển cộng đồng học thuật, nâng cao chất lượng công bố Tạp chí KH&CN Việt Nam",
-      "topic": "science"
-    },
-    {
-      "id": "809966555543e174086f",
-      "title": "THÔNG BÁO VỀ KẾT QUẢ XÉT DUYỆT HỌC BỔNG CHO NGƯỜI HỌC CÁC NGÀNH KHOA HỌC CƠ BẢN, KỸ THUẬT THEN CHỐT VÀ CÔNG NGHỆ CHIẾN LƯỢC NĂM HỌC 2026-2027 - hust.edu.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNRzVpTDBHVzNqWkt2a1JuZmpUbEhJeVpwTGczSm9aSWVZdHB1aE1KSUV6SGwxY21mUmtaNVF2aUF0bTA4OUVSQUt2dW1xcWI3VVBNdUdzZFlyOXJUMGEySXdzcjQ2WG1SQTdhcUpZT3NyelFEcGZYR1M5Z0wydUpfemQ2ajNBUlY2RkU5aTM3MEgwWUhsTjNsX25Gcnk3RWFIMmcyem94c2VrY2lQaXpCRG12QkRNb0dUdmtiVWkyRW5UNlVjaGtlZGlkNm9zSzNkOEhvd18xblZ6LWp1QW16MGlxSHJiRFJZS1BUYUUxSUxHbE1ZNHg3cXROSGJ5Y1NINDlpMG1DMk1XekpaM3VjYTdNOWc2TzRFeEVMQlZRMDBTOENRSS15bzVn?oc=5",
-      "source": "hust.edu.vn",
-      "published": "2026-12-04T10:00:48+00:00",
-      "summary": "THÔNG BÁO VỀ KẾT QUẢ XÉT DUYỆT HỌC BỔNG CHO NGƯỜI HỌC CÁC NGÀNH KHOA HỌC CƠ BẢN, KỸ THUẬT THEN CHỐT VÀ CÔNG NGHỆ CHIẾN LƯỢC NĂM HỌC 2026-2027 hust.edu.vn",
-      "topic": "science"
-    },
-    {
-      "id": "c1d1b21d368a7a1565ff",
-      "title": "Gần 56% doanh nghiệp Việt được khảo sát chưa định ứng dụng AI: Nhà khoa học VinFuture đưa lời giải “thu hẹp khoảng cách” trong kỷ nguyên số - Báo Hà Tĩnh",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdGx5am0zbFJJNkpTVkd0UGlpREYwbXM5WE55VEl4RS1TcWZWMjVPUnl6eEM5WjZGNmV1Y2RvRlZLMDI1UDdvVEJvVjRmVlJkNUlWWFlVc2tMU1RmbzdzZG5CNzJjeDNWa0tHZU8yUkxIUzNkS1VnSWJSakNXZ3F0Z2kwU2xXMHIyU0dlbVZNYTdLN3JMd3VXMjFfZnBSMzVhbTNjdXRnSVJhX2ZwVVhrcWNSb0RLRjZwQ3RUdFNfZ2cwakxGOFUxQ2N4aG5sZnZ3Z3RtRlY4bWZWbWxZb3BLZFhXT0N5X3p1SEJHV19ZQlRkX3V5MUFENGNXRTR4Nk10d3c?oc=5",
-      "source": "Báo Hà Tĩnh",
-      "published": "2026-12-04T09:42:36+00:00",
-      "summary": "Gần 56% doanh nghiệp Việt được khảo sát chưa định ứng dụng AI: Nhà khoa học VinFuture đưa lời giải “thu hẹp khoảng cách” trong kỷ nguyên số Báo Hà Tĩnh",
-      "topic": "ai"
-    },
-    {
-      "id": "4372b548b86f9a96b9aa",
-      "title": "Đón đầu xu hướng AI, tạo bước tiến mới cho ngành công nghiệp bán dẫn - Vietnam+ (VietnamPlus)",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYldjcGdhcF9fTmw1V1E4OFZPaWZQSVFTT3FhTEZ5ZnRUZGVIdjhfeEJNU3NoRzI5OGFsRHo5bmxzSnpkTWZYV2szdC1IZ3IyMTZLclJBNnZfUzNIX2wxTC1OYm1PQUw4ZEsycTlZRzE4Rko4RmpJY182VmRYVEd4TmphY05WaDdHZVBPNHBGS2J1SEk3Y1EtZXM5WnJHZkZLTVk3Q19mOHdmdXJ2dGx3?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "published": "2026-12-04T09:42:07+00:00",
-      "summary": "Đón đầu xu hướng AI, tạo bước tiến mới cho ngành công nghiệp bán dẫn Vietnam+ (VietnamPlus)",
-      "topic": "ai"
-    },
-    {
-      "id": "ffe70a596f199d278907",
-      "title": "Ứng dụng AI tăng tốc, cơ hội cho lao động trẻ bị thu hẹp - Báo Tin tức và Dân tộc - TTXVN",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObm5sTEs0cnlEazA5SDJXUmNVT1BscF9Kblc1cno5ZGJuRnZyRTZrRGlXdW9xZlMyZlpWYXdsQ3p2c2ZTcGpkQlhJNVV1RFVXWEVCVjluVWNza09PWWItM04zeWtkYXFSSEJNLVdBQ0pINXZSemljT19NcUFRQzM0alA1eVVUcXNDd1NVNUlYcUxaajZha2UtNA?oc=5",
-      "source": "Báo Tin tức và Dân tộc - TTXVN",
-      "published": "2026-12-04T09:38:26+00:00",
-      "summary": "Ứng dụng AI tăng tốc, cơ hội cho lao động trẻ bị thu hẹp Báo Tin tức và Dân tộc - TTXVN",
-      "topic": "ai"
-    },
-    {
-      "id": "bc94215179aae0fb3e0d",
-      "title": "ICAI 2026: Chuyển dịch từ dùng AI rời rạc sang mô hình đại học AI-Native - VTC News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjE5eVpRMl9Hd0EyWmRWYlJwT3l4U016S3ZVejdxbWpNdWd0UzhzeGhKcTVRd1hnSTd2MlRaZmJLZHFmN1RBT2wxaFdyakZtXzBDSWdoTXIwNEJRTm5xTTFWSGhOVWRyeWlTNDdQNERTTHExQUxPdmFHakpEOXMzZVl1SHVGYThqTDRTZ0tCamVmNy16Qmd6UC0wSmRud2RsVXFYWEx2N1Q?oc=5",
-      "source": "VTC News",
-      "published": "2026-12-04T09:31:12+00:00",
-      "summary": "ICAI 2026: Chuyển dịch từ dùng AI rời rạc sang mô hình đại học AI-Native VTC News",
-      "topic": "ai"
-    },
-    {
-      "id": "8a3b423b84541c42cd9a",
-      "title": "Điểm nhấn Tuần lễ VinFuture 2026: 36 lãnh đạo đại học cùng giải mã năng lực thực chất thời AI - BÁO SÀI GÒN GIẢI PHÓNG",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTlNYklYSGJZQV83RE9ZbjZsMkNnUzFwenU1YVdMaFpYRU1rV3ZGM0FGczdTNmxsRWo5ZG5fT0J1MXJyd0Rpdm1Kemh4ZHZmS1NsQXc5Z3ZYMmNEb0YtZDMyLVp0VDNxdkJqeXRMa1pha3JoQlNQVFh3Wnhodkd0cVNVLV9RNnlobkxZbV9zS2NScnFQd0h4NTVWVTZnMFVTc3hjT3NLdTVLYXNrd1BtajJKVWJlR01xb1ZhT2RoRHZJTk4wb01QcFVjbzM?oc=5",
-      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
-      "published": "2026-12-04T09:23:56+00:00",
-      "summary": "Điểm nhấn Tuần lễ VinFuture 2026: 36 lãnh đạo đại học cùng giải mã năng lực thực chất thời AI BÁO SÀI GÒN GIẢI PHÓNG",
-      "topic": "science"
-    },
-    {
-      "id": "bca9bc8739b968125bfe",
-      "title": "Việt Nam-Nga thúc đẩy hợp tác khoa học, công nghệ từ nền tảng trí thức trẻ - Thông tấn xã Việt Nam (TTXVN)",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcE9HbVVHc2NIY1dkaFh1REt4RnBYUHV0NC0xem84MU1OMmhuYWUzaTV5WG9HVjl2UHJ0clI3MlN5RFVpWlIzWkE1cnVLUE9keXVxRHF2RU84UEo2aHhUZGVId01nUzNnNkVSZkJVcTRjRHM5NGpnVTRqY1F5YUpacUZYTDZKc2lrekVkZ1VSNEhqajUzYWFQdVFkLU5keFZlMDRNaUxjVFBBODhNSTRwdDN4cVJsekVmcF9KVzg1cmw3aDNHYUFv?oc=5",
-      "source": "Thông tấn xã Việt Nam (TTXVN)",
-      "published": "2026-12-04T09:22:50+00:00",
-      "summary": "Việt Nam-Nga thúc đẩy hợp tác khoa học, công nghệ từ nền tảng trí thức trẻ Thông tấn xã Việt Nam (TTXVN)",
-      "topic": "science"
-    },
-    {
-      "id": "16bd5151da849f76e863",
-      "title": "Chuyển dịch năng lượng nhờ AI - Tạp chí KH&CN Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwcEJXa2tnVFA2ZzlBTGZ0WDlfeTFCQkZpdWZicFpuN3dRdzJTWEI4TzBWQm5lak5FcW5fS0tCdXlTN09IWTduc05KVExJU01Ha2NQUGFKOFpNTmMtcVVubE1WTzd0X2F2?oc=5",
-      "source": "Tạp chí KH&CN Việt Nam",
-      "published": "2026-12-04T09:20:01+00:00",
-      "summary": "Chuyển dịch năng lượng nhờ AI Tạp chí KH&CN Việt Nam",
-      "topic": "science"
-    },
-    {
-      "id": "9fd9a150ed46466ae4f6",
-      "title": "Mở màn Tuần lễ VinFuture 2026: Tìm lời giải kinh tế kỷ nguyên AI - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVpxWDRQRkhzNFpCcWdlZlNPZlRqTnFBMzlGU3ZaMUVlNlRIZUpFcGJDVUJ4WkJqVG13a1QyQnRqaG1iTnk0X2lKWUpuUUdyYm1meW52SUM3cDhQbHBLZ2U2YzRDLWNIOW4zNnBxYkk2SjZWblpJM2ZNTmNKc1MtN0plQWU4Q0dsQ0pDQTI5Mm53MDBlTE1PNi14Z056V2M?oc=5",
-      "source": "Báo VietNamNet",
-      "published": "2026-12-04T09:20:00+00:00",
-      "summary": "Mở màn Tuần lễ VinFuture 2026: Tìm lời giải kinh tế kỷ nguyên AI Báo VietNamNet",
-      "topic": "ai"
-    },
-    {
-      "id": "a2fed815404146a7d1ee",
-      "title": "Ngành logistics Việt Nam tăng tốc với xu hướng chuyển đổi số - Trung tâm Nội dung số và Truyền thông",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUtQcVl6SFVsUXlzaFlfWmlUOVRJLTc2YmNIM2d3OWo0dGE2bWFhNHVBMVdUQkJJVUR6aXlQd0NlcHRpWjNKNmZVR3o3clZnSkl3dUdyaW9UdGx5bXVDTTNuM3lzRUtFX3hsdGM2TGxORmFrNUtCaUhRSFpLc2pOQWhoX29tRTh0dWhhZTJNU0hsYTA3N0tzUEloTXNybUNYLTdSMTVLdWgwU2M?oc=5",
-      "source": "Trung tâm Nội dung số và Truyền thông",
-      "published": "2026-12-04T09:16:45+00:00",
-      "summary": "Ngành logistics Việt Nam tăng tốc với xu hướng chuyển đổi số Trung tâm Nội dung số và Truyền thông",
-      "topic": "ai"
-    },
-    {
-      "id": "f972f90b6bf63ec7a22e",
-      "title": "Chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường Nguyễn Thanh Hải dự Hội nghị chuyển giao Bộ học liệu đa phương tiện cho TP. Đà Nẵng - Báo Đại biểu Nhân dân",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTnZieXBaTWR6MUVxaE1mcmQwRmk0RmJNX0hjVjhOMUwzUGVhWEtBSEVlM3NWTG5wNi1Wemd3LXNIVVVBZjE2QXJzdVNIMHJqekFhVVVQUEZsVE1UeE16ejRsVDFrTjdSTjVsWnA2ZkRVaHdjNTAzOWwxRXM4ZjRzSm1DdVdET3g5UUdnVEpKaDMyazBRN21DUHVPcnlEb3pzWmtFaElnY2FVaEZLa2daS2dzSGwzaC1RYnVoWnh6NjluZ3RiZ3RheTlnY2g4cnVGQ2p1T1R0TE5qUEx1UEdPT01WdnlkZmJreDRobXNWVU1leExVWUt6Ti1qaWU3NlZidWc?oc=5",
-      "source": "Báo Đại biểu Nhân dân",
-      "published": "2026-12-04T09:16:01+00:00",
-      "summary": "Chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường Nguyễn Thanh Hải dự Hội nghị chuyển giao Bộ học liệu đa phương tiện cho TP. Đà Nẵng Báo Đại biểu Nhân dân",
-      "topic": "science"
-    },
-    {
-      "id": "c644356c36801d31eec5",
-      "title": "Taxi bay, robot pha cà phê tự động sẽ 'đổ bộ' Hồ Gươm cuối tuần này - Báo Sức khỏe & Đời sống",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVl0V0RUZUlVYXlZQkI4R2p3ZWZCT3k4dXExQzFzc2pzNGEwME9xcHZLa0F1U3o3Sjd0akxxTDhDS09RZ2x4S3NhdWR4S3BvRThEaXc1Y0h3V2MxbENZUVp4TDNLZ1g1Slp1Z2VNYUxBaHNLWm1FMWJsbFpmVnF4OHFHMUgydEtNZzBReGQzMEtRTDZKTmRKcjhSU1dSVHg5bTItZ2FmVXIyM3hvNkZUTTFn?oc=5",
-      "source": "Báo Sức khỏe & Đời sống",
-      "published": "2026-12-04T09:16:00+00:00",
-      "summary": "Taxi bay, robot pha cà phê tự động sẽ 'đổ bộ' Hồ Gươm cuối tuần này Báo Sức khỏe & Đời sống",
-      "topic": "robot"
-    },
-    {
-      "id": "c77edabe36b7b1d6f054",
-      "title": "Công an phường Ô Môn tuyên truyền, nhắc nhở trường hợp đăng tải, chia sẻ video có nội dung bạo lực trên mạng xã hội - CÔNG AN THÀNH PHỐ CẦN THƠ",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMXQ2Tm1VeFZnaVpwNUo5OUkzeWV0Wlh4NlRuNGhPMy1IekhMVWhIRkFZRG9jQTdrbGdpXzR5ei05UTNfRmMwWGw2WHk5NU1ma29kMmZnbV9FX1UtN2RkajJYc1RQRHNpT1F5bVI4aWRKUktvd0M0YjFuU3ZJVEtCOF9CeERzRkV4c0c0V2l4ZzhjYzdQNGxfbTd1MXJuN2IzbDA3aDNCNS1yS3ZUaHBaa0h0Ty1Uc0prMV9UczZhSVdmZ2t3ZE9xM25PSXFpZ2RFVUZWNnZzSnhDUkliVWVrVWFZeTNBY1MwWmM4NC1jNEVKbG02azRieXlhYmZhaEl4c1ZMaHA5aTU?oc=5",
-      "source": "CÔNG AN THÀNH PHỐ CẦN THƠ",
-      "published": "2026-12-04T09:09:52+00:00",
-      "summary": "Công an phường Ô Môn tuyên truyền, nhắc nhở trường hợp đăng tải, chia sẻ video có nội dung bạo lực trên mạng xã hội CÔNG AN THÀNH PHỐ CẦN THƠ",
-      "topic": "security"
-    },
-    {
-      "id": "46cfd2a86e917741d0ee",
-      "title": "Ngày hội Trí tuệ nhân tạo Việt Nam: Thúc đẩy phát triển hệ sinh thái AI - tin.skydoor.net",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHM0SlpnTmRVY3A4UWdzbUx4b21EQm1hbHlXeGg3aEZXajFEQVRrWlkyZHJDdExZRld4ZElNN3RFZ1piZDJScGJSeUJxUEZYOENnd0tXUHJJV2lRY1FWenRPZWxESl8xc1V1RXhObUNNVEdWTUtLY2dOeE8zM3hyYlNzUUJnZUVOODlPdm9tMWxENE9YNWpwRzFFRTU4YjBqekNiMGhjamV0eFIxN0tV?oc=5",
-      "source": "tin.skydoor.net",
-      "published": "2026-12-04T09:08:02+00:00",
-      "summary": "Ngày hội Trí tuệ nhân tạo Việt Nam: Thúc đẩy phát triển hệ sinh thái AI tin.skydoor.net",
-      "topic": "ai"
-    },
-    {
-      "id": "ee1d596cab83d4079814",
-      "title": "Sơn Trà tập huấn ứng dụng AI trong công tác tuyên truyền nghị quyết của Đảng - Báo Công An Đà Nẵng",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1ZqdG1ueHhHLXhYYkhoYmQxRGRIUVhUc2xMb2NjN3dYLVMyemdObThrTDdEX1N1b2NkT1NZYzcwMnpKOTVhSWpMZ1JZWGZSWkQtdHFWOWMyQUd6MmF2d25qcU5EbnNZbk9ZTE5leDc0RmxtUGt6d3JrNDhXRno4Ty1YUWM4WFF3bTdMOEIzZ2JpQkFwMzV3ZnJQWmpfMGJPMHFvQzUwdTF2LVF4VlQ5bWdn?oc=5",
-      "source": "Báo Công An Đà Nẵng",
-      "published": "2026-12-04T09:04:00+00:00",
-      "summary": "Sơn Trà tập huấn ứng dụng AI trong công tác tuyên truyền nghị quyết của Đảng Báo Công An Đà Nẵng",
-      "topic": "ai"
-    },
-    {
-      "id": "009d50e9e1ce5d33c7b3",
-      "title": "Facebook hạn chế đề xuất nội dung AI không gắn nhãn - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNWxxTjg3a1JnSUdJYzc2UzIwWmFxUGxfbEpLSEFCWE5GXzZWMFNCX0RGcHdpYUpKOXBZZmx5MVI4VDE3VnRoREl0SU9fbXEtc0tEUGs1Y2tISVgyWVMxMDFzRmdwNG9DRks2cm1XRFljT3FPTWdPMVJkRm9YX3IxcTB0LXBzY3FXS2tvSnVIYw?oc=5",
-      "source": "Báo VietNamNet",
-      "published": "2026-12-04T09:01:00+00:00",
-      "summary": "Facebook hạn chế đề xuất nội dung AI không gắn nhãn Báo VietNamNet",
-      "topic": "ai"
-    },
-    {
-      "id": "046eabba19b806df43ca",
-      "title": "'Chìa khóa' tạo đồng thuận trong người dân vùng Dự án Trung tâm Nghiên cứu khoa học và công nghệ hạt nhân Đồng Nai - Đồng Nai Online",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTDI2dWZPU056cnNFSW92S2xpSktuYWY4UGhXR29McHNlVlVkTTlrS0tjTktLclVKUy1fZTNVdk9FNWlVT2p6M29SWkhKWTJhRFRsUWVmeld5WXRhUlhrSnE1Z19YNzRqOTZZNXJXaG1xcXRHZ2ZxMTd0d2J3N2JCbmpudHJ3NkJwUndEczk4b0NUcVRkYkxTSXI0VmlNTm1vby1lMDFLamNUanNpeVoxN29aMFdiTFhCbHF6X3B2TnFUandHd2gycFg5Y1hYVTU4NUhUenpqNXhvYTdUVGRPa1FHeVY?oc=5",
-      "source": "Đồng Nai Online",
-      "published": "2026-12-04T09:01:00+00:00",
-      "summary": "'Chìa khóa' tạo đồng thuận trong người dân vùng Dự án Trung tâm Nghiên cứu khoa học và công nghệ hạt nhân Đồng Nai Đồng Nai Online",
-      "topic": "science"
-    },
-    {
-      "id": "562eb3352886961c1c39",
-      "title": "Chuyên gia bàn cách ứng dụng AI tăng lợi nhuận bán lẻ - VnExpress",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSFVwYWNvOVZRMHk4VlV0TEwyTEZBSElwRU84M1dBaTZGdGl3SXNQZzhEQ253Nlh6UnBtXy1MMWViY2Jfa0VjSWxOMUc0b1BJTkxlMWxQV1lUWFNub3dxX254aG5MVkxObDhXekFIdTJ3TWE2Zm5PWndjNE12Yjg5VWFPTUk5N3QxS3ZJUDhtcThlQQ?oc=5",
-      "source": "VnExpress",
-      "published": "2026-12-04T09:00:00+00:00",
-      "summary": "Chuyên gia bàn cách ứng dụng AI tăng lợi nhuận bán lẻ VnExpress",
-      "topic": "ai"
-    },
-    {
-      "id": "c16792aa77f7cb63d46e",
-      "title": "Gần 56% doanh nghiệp Việt chưa có kế hoạch ứng dụng AI: Nhà khoa học VinFuture hiến kế thu hẹp khoảng cách số - VTV.vn",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVlF5VV9CZmx1SE51aVFDZWJIcVBqMEtST2pXTHlRc08xQk5FTFJwLW5OSk5FZWtiTDZ5V1o5V1dwUXdHeExoVzdsOGZ6bVdzMktMcWdFRFRTQmlrLTE2SFlSUGRkMmMwX1dOVDU2djhVdkVqbHhmdTBpaGJPdmFJWVIwUDFmbUhVLUJnN3MyU2xWZDIySWJxRFAwTUNBX2l3TjRJSzJOYzFXM014R3NBUGowUHlJQlAyN2toZGZqLUxGaFNIY0V4dVZYSF9WRG03bkwwZ3M1UU9pbDBRQnc?oc=5",
-      "source": "VTV.vn",
-      "published": "2026-12-04T09:00:00+00:00",
-      "summary": "Gần 56% doanh nghiệp Việt chưa có kế hoạch ứng dụng AI: Nhà khoa học VinFuture hiến kế thu hẹp khoảng cách số VTV.vn",
-      "topic": "ai"
-    },
-    {
-      "id": "31d46ebbae8b2228815c",
-      "title": "Khai mạc Hội thảo quốc tế: Giáo dục nghệ thuật sáng tạo trong kỷ nguyên trí tuệ nhân tạo - Tạp chí Kiến trúc",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNy1yQ0RCVGxqdUhCYnYxYjljaDNQbWl2NjJlSURwN254RF9fVXVnR3RCekFNVVZHaFpVWVNLeWlHbGozOUFfRWg4MVRXZG5OVkQ5aHBDSHRIOXIyQjdRZHFUdHFXYUxWNEZ5SnVjeHhubHI5S0Y1MVU5MTBObFF1MlB3aGxscHFvZ3FCRFVYb3YwejNJNlFoNTZFQ3dXby1yTjZyUnlCOHJTYXRSYTd4SWprTmo5SWpWRGNxbzJQSTltbWZUZEJpR0ZvMmZKczA?oc=5",
-      "source": "Tạp chí Kiến trúc",
-      "published": "2026-12-04T08:57:23+00:00",
-      "summary": "Khai mạc Hội thảo quốc tế: Giáo dục nghệ thuật sáng tạo trong kỷ nguyên trí tuệ nhân tạo Tạp chí Kiến trúc",
-      "topic": "ai"
-    },
-    {
-      "id": "2192f714112ac3c79a89",
-      "title": "Công ty Nhiệt điện Thái Bình nâng cao năng lực số cho người lao động - Đảng bộ Tỉnh Hưng Yên",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTlMbzFYbWVsTTM4QzJnSFA4bEQxYjJfYkJiODhJemJxRldFbGdwUE9sOC1NcjA3NU9SV3cxSWxnbHpiOHJoYk9PZVc1SVFybmxYc1ZYbGNTbERSZmtESWN3QVZHYTRkazhXd2lMcGd6UnZtdFJsNEpTZ1lubVpMZThzUEJOX3FmOFpoUmZpZXNVWnlWTkhydlRxTzhjSVpiQVFDU1Y4OA?oc=5",
-      "source": "Đảng bộ Tỉnh Hưng Yên",
-      "published": "2026-12-04T08:53:57+00:00",
-      "summary": "Công ty Nhiệt điện Thái Bình nâng cao năng lực số cho người lao động Đảng bộ Tỉnh Hưng Yên",
-      "topic": "science"
-    },
-    {
-      "id": "c0439843b30adcd17d9e",
-      "title": "Mong muốn SpaceX mở rộng hợp tác với Việt Nam phát triển chuỗi cung ứng, kinh tế không gian, trí tuệ nhân tạo - Báo Nhân Dân điện tử",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZDVZN09KUGxBRmI4Q2dTVFBBbXp2bG5uX2ZWd2tCd0V4MjhrN0l2TnppTnpRYVp2emU1UzNtVEdtQ0dxdE93cjVGdUlSb3hIM0ZSNlZHLWVybXhoSms4OUlWV3Y4M2tqZk12M2xTazlfYk0xWmV4Q2lyZndEYUprLVE0S1V5YU5qcTJIWHVBR2tQcUNfMXFyNGZsd1lid3lJeVJoYjNIaUZOcnVEcUVjaWtzZUo2MmVIQVNyZmhKVXBUeVV6R0pXcVVQWjUtcWNTdDBjZGh2cHR4VzQ?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "published": "2026-12-04T08:53:31+00:00",
-      "summary": "Mong muốn SpaceX mở rộng hợp tác với Việt Nam phát triển chuỗi cung ứng, kinh tế không gian, trí tuệ nhân tạo Báo Nhân Dân điện tử",
-      "topic": "ai"
-    },
-    {
-      "id": "0d0f0a6d859fb059b16b",
-      "title": "Tháo gỡ \"điểm nghẽn\", đưa Cần Thơ thành trung tâm khoa học - công nghệ vùng Đồng bằng sông Cửu Long - BÁO SÀI GÒN GIẢI PHÓNG",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSlZEUnFPd3JXM0tXM1ctbWp3Z21hdjdGZXlDZGdIYmNGUXlqbFB1UFkxdkZsLUdRTDFlNW5jWWRhdHpCbzRGcHY3SWdobzdhNnplWVRGbXY4eVJrcVNYQWN1N3dxYVF2eW9aUnVfWFRza0xrN2JMRVNpODc0a2ZOdloxZ0VadjNlb1FqendWZ0ZxQUdBemppclRpdVVzUmFMTHJ3LWhsUURLX29oMms0TFk2U2ktS0FHQThRQmp5WWE3am82NDRiRXRBRndFNE0?oc=5",
-      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
-      "published": "2026-12-04T08:52:59+00:00",
-      "summary": "Tháo gỡ \"điểm nghẽn\", đưa Cần Thơ thành trung tâm khoa học - công nghệ vùng Đồng bằng sông Cửu Long BÁO SÀI GÒN GIẢI PHÓNG",
-      "topic": "science"
-    },
-    {
-      "id": "ffc20657d9e6e57af44f",
-      "title": "Thúc đẩy đổi mới sáng tạo và phát triển bền vững vùng Đồng bằng sông Cửu Long - chinhsachcuocsong.vnanet.vn",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOFZOa3RpUDJ4eHRxajEyYlFXc2hTd2lURUlZeVFCdDNNSEdTTWU5MjZweVFqNjZNR21FcjVNZktaU3BWdDNiTEplaDVSbkZvejRSWFlrUzlOZFJwTzVLR2FITzNGdXIxXzhVRlRQN0htelhPMUt5OHZkMjdCMkJvTldzQ1FOR3FJMUpPNHo4eF9zWkd5ZWpicWdVNUlIZExGNU5lcTBFb1o2QmpiSUxQZ1BNUW4xSXZGZTBBTEVtZ2VnOEk?oc=5",
-      "source": "chinhsachcuocsong.vnanet.vn",
-      "published": "2026-12-04T08:51:00+00:00",
-      "summary": "Thúc đẩy đổi mới sáng tạo và phát triển bền vững vùng Đồng bằng sông Cửu Long chinhsachcuocsong.vnanet.vn",
-      "topic": "science"
-    },
-    {
-      "id": "aaf4f85491f1d5406d6a",
-      "title": "VinFuture: Khi những công trình khoa học không dừng lại ở lễ vinh danh - Báo Nhân Dân điện tử",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ254d2dFek4zNVZJT1d1VHVON1A4dm42TmtqRXkxa0F5b2tTN1lFQUJCS3FyZDAzbktfNzFvZmtYQVJCU21tUzdPR3AzV2wyN2c4WUs1bWpQT1MxeGhRalpySTlWMnQxUlRSQUdfbVRCTXptVVFDVFBxd2xyMmhocEFPU3p1TzlXUUkxcUhRVkFRRnZTa3JjY2hZUHV3UG1DSmduTm1vdUc?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "published": "2026-12-04T08:50:53+00:00",
-      "summary": "VinFuture: Khi những công trình khoa học không dừng lại ở lễ vinh danh Báo Nhân Dân điện tử",
-      "topic": "science"
-    },
-    {
-      "id": "e763b98d802842b3ca18",
-      "title": "Bắc Ninh: Ứng dụng trí tuệ nhân tạo trong dạy và học môn Toán - Thuonghieucongluan.com.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQXy1JUDhvRlRZV2FGTTcweU9hMU53bldPbWlVazNQeWhQSzhZcGJ1SHpNajVkVWhkWjRwekFya3A5TnVtSzZmV3hTeDJiVEdkbkhNV0NRYmRvb2Q1QjlPX01YRW1ZU2ZCV2RFbXdHdWM5dldRNGNFcHpkMG5weVozZ1ZZdVlDazNiYWw4VnBrSjJaYUdSTndHWlZSYzRsdzloVlNubE5xMHBXbFk?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "published": "2026-12-04T08:39:00+00:00",
-      "summary": "Bắc Ninh: Ứng dụng trí tuệ nhân tạo trong dạy và học môn Toán Thuonghieucongluan.com.vn",
-      "topic": "ai"
-    },
-    {
-      "id": "5695f2a12a2de277146e",
-      "title": "Advanced automation in STEM education and vocational training. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOck5aQmlJU3ZuTF9LMWl2N085Q0F4MnVPSVU4WmVnTmRmVkFqcm1TbnpZbFFUVnd1SVl0RGJ0UnZUQXc2cE9wOERIYWFtNWw3MWNHYXlXS28wVzgwNmpCMW9MeFdQelgwV1JZT3h3ZkpfRmt1NW8tdUJUT1J2NVVrdE4xb3RoR1V0dTU2ay1sQkN3MWlL?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-04T08:34:56+00:00",
-      "summary": "Advanced automation in STEM education and vocational training. Vietnam.vn",
-      "topic": "science"
-    },
-    {
-      "id": "b9f100c483a5ce65afac",
-      "title": "Nghia Do creates momentum for development from science and technology. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTnh4SGNDYWxKaHNFT28xaWVIa1ZJTDVGLVRzbzJ2bENmbG03UHR6Mkhwa3FyUVhVWjNaZ29QejRyNGU2WWliTXdQekItcThtTkZCR1ZxbWdfMWV5UnhQeDdnUElBQ04xRlpLQzk2Y3hmdE5YNHBPWjJwY3c1REZRbWhtaVNVV2UzbE12WWNn?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-04T08:34:55+00:00",
-      "summary": "Nghia Do creates momentum for development from science and technology. Vietnam.vn",
-      "topic": "science"
-    },
-    {
-      "id": "5d3bfcc97cbce7c2ade8",
-      "title": "Chuyên gia cảnh báo những rủi ro khi dùng AI viết email công việc - Báo Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWxVeUNyZ0NjS2M2ZWJBdGNCSGFNS2V6SmVreUY3SWxldGVUd0doLXhVU0VoRy1Gc01jTU9Fa3RJcWdjRWltMVhpWG54c2w3QUQwOVdWRXI3WHZBOTVKVnFVSnZQNF9PV0x6dEMwYzBSOTZiVVJ6bXhNUHU3ZGxVX3pLcGJiQVhnN2xmS29fUFVhdXNLN2daTkJieU1lQnBMTkYtb1FZNVFVaE0?oc=5",
-      "source": "Báo Tuổi Trẻ",
-      "published": "2026-12-04T08:34:00+00:00",
-      "summary": "Chuyên gia cảnh báo những rủi ro khi dùng AI viết email công việc Báo Tuổi Trẻ",
-      "topic": "ai"
-    },
-    {
-      "id": "5185ed559ba97e8f7469",
-      "title": "Đi tìm \"nền móng\" cho kỷ nguyên phát triển hạ tầng Việt Nam - CafeF",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVk0xTDFCSFdOR0xhSXZBb0s1M2FJV3UxRGNrSFp1MmxDOVNHbVlSdkZqeFQ5M2ljUGNFODhkcGFtYmpMNTR2Y3Z2UjBjU2xGSWhCVGtkUTBfcDNuZm5leXRUTnZKckVPb3dxaGVzY2tSUG4zZXdrQUNNbUFra29ha3dQNS16MkphcmEyQlNLOE9YUTVpblpfZXVKdkc?oc=5",
-      "source": "CafeF",
-      "published": "2026-12-04T08:33:00+00:00",
-      "summary": "Đi tìm \"nền móng\" cho kỷ nguyên phát triển hạ tầng Việt Nam CafeF",
-      "topic": "science"
-    },
-    {
-      "id": "82b919ff1b364cb09b49",
-      "title": "Facebook hạn chế đề xuất nội dung AI giống thật không gắn nhãn - VIETTIMES",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa0ktN082VWZwTFV0WUVPSDd0VTE4ZTBvOXlRcDBOSWYzdjU3eFd2N29uNE5kdnFGdktodkpyc3dmd3BXSjRWSktBZlRMZUxleHZsSWFLZ1ZQMkZYWVVpZWdqY3V6ckxPamFpVHpZN0F4U1FaNGhQdWdmVmNlS3JDS0txU21Ib2QtdEdNZWliUDBjeG4zYUxWZXhoNDIzVmNL?oc=5",
-      "source": "VIETTIMES",
-      "published": "2026-12-04T08:30:34+00:00",
-      "summary": "Facebook hạn chế đề xuất nội dung AI giống thật không gắn nhãn VIETTIMES",
-      "topic": "ai"
-    },
-    {
-      "id": "907a5f950e9a255ed583",
-      "title": "Gần 56% doanh nghiệp được khảo sát chưa muốn ứng dụng AI, chuyên gia VinFuture nói gì? - CafeLand",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeWROSWVwWWVOazF0RGNqNVB4c0E0bDRfbnRpcWlmY1FqNm14YjY4WV9JZVREdTNlTWdmSXpvOHpoQl9pcG9jczJSb0ZyVjFWcHMtZEczdXk3cUYwakF2ZTVVMk1fNDVpV2Nqa24wLUYweVBEUmhTWVhVUDNEZmIxZjFsdUJ3VkhPcDBEa2lSQ1BfWEJHczFoMXpaZHdCTU5uOHU5aVdyQWF5Nm9wZExSYUhqX2JWcTZvSVRCY0RJM0U?oc=5",
-      "source": "CafeLand",
-      "published": "2026-12-04T08:30:00+00:00",
-      "summary": "Gần 56% doanh nghiệp được khảo sát chưa muốn ứng dụng AI, chuyên gia VinFuture nói gì? CafeLand",
-      "topic": "science"
-    },
-    {
-      "id": "26d0bcadb85a8f167ef7",
-      "title": "Hanoi officially recognizes the Innovation Center. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWG1uM05FUllERTB5enlTMW9XT2hvNjlnSEVZZUJxdG9QajN6MVFiSmhVZWdxTGowU3hUemEwZlpyX3FsMTZHSkExZ2d3aXVnTHlGelRKLUU4Q0tVeVVvYUFna2Y0dGVpdnFFY2ZQYVAxWDFyU0RBZ0NQRTZUNnNFMXF0MVVjWEE?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-04T08:29:04+00:00",
-      "summary": "Hanoi officially recognizes the Innovation Center. Vietnam.vn",
-      "topic": "science"
-    },
-    {
-      "id": "282ad501b6aec0603aba",
-      "title": "AI Thực chiến 2026: Ứng dụng AI kể câu chuyện di sản văn hóa phi vật thể - VTV.vn",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNazUwNkNIaDBQWVVoNUxWem9QcGdTNGwxYXE1N1hyaFlxYVdfVFgzUHY3MmFaeGtxTXFHLXpEYTBld2V3bWo0NURseWxhWU1YN3VRLVAzOTdYVjcxazdWNVg4Z0ZlbGhBREpHTXR4c2MzakhadDZ6U0I4WWw3Q1gtNV9seXl5QmlvZXVDbEs0V0Z6NzhEQVRuc2VyZHZLUkVIUks5Z040Vl8wMGtwRFE?oc=5",
-      "source": "VTV.vn",
-      "published": "2026-12-04T08:18:00+00:00",
-      "summary": "AI Thực chiến 2026: Ứng dụng AI kể câu chuyện di sản văn hóa phi vật thể VTV.vn",
-      "topic": "ai"
-    },
-    {
-      "id": "b64f45e8329d208f4a5d",
-      "title": "Đại hội đại biểu toàn quốc Hội Thủy lợi Việt Nam lần thứ VI, nhiệm kỳ 2026 - 2031 - vusta.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObzE0c192dXRGck92cTF5Q0RzTEZ2T0I4c0RCTi00NndrdUs5eWVZbkVpWHVTQzM3RFZoZ3FWalg5QjNBUDBzdlU4VjlWWWg0TVAwaVo5Q08xQ2t2U252Y2x0d1VaSWs1RjZvdU9FcjBOSkJPRU5RSnBVbDl2M1VfazV4VmRUczE0dTdtdUo0N3RjUEQyeHpOZWNMWHlWSlV0enZHdE1QbU1BNDQ?oc=5",
-      "source": "vusta.vn",
-      "published": "2026-12-04T08:18:00+00:00",
-      "summary": "Đại hội đại biểu toàn quốc Hội Thủy lợi Việt Nam lần thứ VI, nhiệm kỳ 2026 - 2031 vusta.vn",
-      "topic": "science"
-    },
-    {
-      "id": "f80b715f6a8a581345cc",
-      "title": "Meta cập nhật cách thức đề xuất nội dung do AI tạo ra trên Facebook và Instagram - Advertising Vietnam",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT3F0UDhkbnBIUGgzaUpUdVNldzBBdXlULWRMRF94MWJ5eEtYUTJfMVJtYlRnTTJpaFN1UDJYNGhLeVFDWGFNU3ZFM2k0MlVQdGtmUEN2VExsaWFHOW1BMVlLYzNJTVAxcnNKblhLXzFtS3pVWnhqbHg0dDdiZjBUd3BPY3Z5czUzQnphVHB5OFFtM2NqVk1XN3d0V01XZmtmOEREOTJPbXB4UjJXbGNXU0toZWRIWGNMZFhF?oc=5",
-      "source": "Advertising Vietnam",
-      "published": "2026-12-04T08:11:20+00:00",
-      "summary": "Meta cập nhật cách thức đề xuất nội dung do AI tạo ra trên Facebook và Instagram Advertising Vietnam",
-      "topic": "ai"
-    },
-    {
-      "id": "c52738f6dd8abe75ecf0",
-      "title": "The data security race ahead of the quantum computing era. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbHNVeVZzSlJZM2ljVEltRDNJNDYtcUN1cE1Mb3Fac3k5Z2hLbW5YTWpBVDd4TURJeDVzakk5cVBvR0V0Q1VPUWk2ZUZWZ3pNdlFlejJYU0hnUFl0SWhJaFQ5cUJ3Qm0zSHFMUm9qcHlQM1hTZVRPMGVXS2Q3QkVsY2lLdVlxRkNDemNnNnpn?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-04T08:10:47+00:00",
-      "summary": "The data security race ahead of the quantum computing era. Vietnam.vn",
-      "topic": "security"
-    },
-    {
-      "id": "a64da4915276b7e36471",
-      "title": "SpaceX tính đưa Việt Nam thành trung tâm sản xuất Starlink - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1F5N0hUaVlSZzFzTVBVMEwxUTM1WTRNX2lrbkkwcFZySHBvejVXbHJydm02TUI2dHlwZ1k1SmRWZFh6NW1ZbGtSeGtWZXFZLU9qVTZ1VlJ5MVRVXzU2YkJNdXVSTW9vYXdLWjIxanN6VTZSQzVEYXpkMGdUa1VsbU1OdnVIUG1lZmJvYmtyLUtWYnMzMk96bFdTWGtaVm43YVBGMW9Md2d5YkczZi12dU5pcw?oc=5",
-      "source": "Báo Dân trí",
-      "published": "2026-12-04T08:08:30+00:00",
-      "summary": "SpaceX tính đưa Việt Nam thành trung tâm sản xuất Starlink Báo Dân trí",
-      "topic": "science"
-    },
-    {
-      "id": "5245b211d16ae601255a",
-      "title": "AI không thay thế được thầy thuốc - Báo và Phát thanh, Truyền hình Lạng Sơn",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nN1IzU21GSU9NZUI1UFhDWXNPRVR4dDN4UndEY2JLbDNLMHhXT3dnbDEwZ0YyOUpWM1hLSHBSMjlvMWg2T2JlclFHVll6SlBlQmNoME0wd0pNcHE5RC02XzJ4RXVzQVhGcHlTVTVSZVVkNEExLXQ0d2V3?oc=5",
-      "source": "Báo và Phát thanh, Truyền hình Lạng Sơn",
-      "published": "2026-12-04T08:04:53+00:00",
-      "summary": "AI không thay thế được thầy thuốc Báo và Phát thanh, Truyền hình Lạng Sơn",
-      "topic": "ai"
-    },
-    {
-      "id": "3783eebba79b66372592",
-      "title": "VinFuture kết nối tri thức khoa học thế giới với những bài toán thực tiễn của Việt Nam - Báo và Phát thanh, Truyền hình Lạng Sơn",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQnJyYUtMdnpvbVFzTmZBS2FRV3lJODlUNVhmY2ZQVEp6VGh5N29oVHpVM0MwcF93Rkc3cU5KVGFQYXhVeWhTYTZoX20zblhXMnNtQWx4THlSMlpuNUQ0Nm5jR0txUzhPbV9rMHNZUE1WQ1VQU3puanJ5bEpHWWhUX3lPMzcxU0JleEJGeTJrQmNTamRBNHdRTmpDZVpFYzJmSnA2MFZOd3YyazVSR2oyR2ZWRzQ2OG1BSVdhQlRYTDI?oc=5",
-      "source": "Báo và Phát thanh, Truyền hình Lạng Sơn",
-      "published": "2026-12-04T08:04:17+00:00",
-      "summary": "VinFuture kết nối tri thức khoa học thế giới với những bài toán thực tiễn của Việt Nam Báo và Phát thanh, Truyền hình Lạng Sơn",
-      "topic": "science"
-    },
-    {
-      "id": "5f5479aeb3c04b4b979a",
-      "title": "Những thông điệp thiết thực về an toàn số - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSlliWmNfZFFWUU44dU1WMXZGMnFvMHBlcVFWV0ZOSEEtOGQ2OEVIMUFMT3NkVWUyUUlmaWp3NDNKbVJnbHNibno3dTNfX2VBT2hGSHZYODZPMDRIZHNGUVU5eTVwVFdTaFZHd1hXSGkxMTdDUEcwanBpZVcxYlBGeg?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "Những thông điệp thiết thực về an toàn số Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "topic": "security"
-    },
-    {
-      "id": "5c7abf77a6bb589bee51",
-      "title": "Ra mắt Trung tâm Điều hành an ninh mạng tỉnh Hà Tĩnh - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSlgxaTNHZDFEdW9YM1NpS05KTzNoa2piV1BqRmpGTl9mM1RaVmVHTW1MTThiVUE3QzI0amE1X2dDak5LaksyV1R2R0JwLWNncjVfS21CdE5CbFBUNjlTcGowSlZvVkpiQ1ZaeUREUDNjOVRfRlA0SGxKTEg3S0xoeGR5SWFEb2RQdGN4TG9pUQ?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "Ra mắt Trung tâm Điều hành an ninh mạng tỉnh Hà Tĩnh Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "topic": "security"
-    },
-    {
-      "id": "dc611950e930abf82e57",
-      "title": "Hà Tĩnh diễn tập thực chiến ứng phó sự cố an ninh mạng - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2w3VTYwajZwZ0V5d1lDbmd5cEZDR3MzajREcklBQ3VaalNEaFcwaHpkOVJBX0xQb0Y3bmR3WUxrSEVUQ25KeXFvc29VbFNfVXplWUVmU3FkVldHY3RZeTc5Z1ZreEVibXpMTWdPTkk5OEtFMG03dnVYSmxQR0Q3bkczdk1xbHFxbDZCS3d1WHh3dw?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "Hà Tĩnh diễn tập thực chiến ứng phó sự cố an ninh mạng Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "topic": "security"
-    },
-    {
-      "id": "3902f6150488559aa022",
-      "title": "Đắk Lắk tăng cường kết nối, hỗ trợ phát triển các sáng kiến, sáng chế không chuyên - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQjROdFJ1NFlZbDNlWFROVjQ1ckd1cFIyUnVsUDE3TE9pX3ZKVmVXOW9OeDJ0ZzI4QU9aTXBMMVdKSFNQOHU1ZVk4YUdkcE9Fcmk3Z3JiSUhpRGFRN2lkQ0N3SWV4c2Q5TXB3UjJYSzVicmhxYlMyNElfRDBpWnRDRTRheFJNQk9XNXZZUW1rbjVab0ZIYk9CUlNZMk1sam11UE52ZFN6WUNUZw?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "Đắk Lắk tăng cường kết nối, hỗ trợ phát triển các sáng kiến, sáng chế không chuyên Vietnam.vn",
-      "topic": "science"
-    },
-    {
-      "id": "0585967327b1d4553337",
-      "title": "Hà Tĩnh ban hành kế hoạch tăng cường an ninh mạng, bảo mật dữ liệu trong toàn hệ thống chính trị - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYk9oQ05ZWENQMXhnMUVaSWhySEZlclpid2dtU2lkY0J0VGVDMXhjTGZrVDlJSnFzcmxmU3ZjX2VhQ0lQWE5QbG1OOXdSV0JJcEhIQnJNNW93NjZwVmN2ZENVakI5ZjJhM2lBMnF1akpueU5lTVZFQmItY0JDLXYxQTU0WklsajdvRW9PLW9DSExEYXE0cWgxZ0duUERiLW5NeTRnM1JGMHd1VlowckFyb09RWG43VlZaWFJ1aVVNSTBHMFZNcUFMXw?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "Hà Tĩnh ban hành kế hoạch tăng cường an ninh mạng, bảo mật dữ liệu trong toàn hệ thống chính trị Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "topic": "security"
-    },
-    {
-      "id": "be08a376ddcbf3af0507",
-      "title": "Kỷ nguyên vươn mình: Chuyển đổi số là cách mạng công nghệ, dữ liệu là tài nguyên - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0g5Q1k2R0RGa1l4ZGFBSDRscnVPeHEybE5EQ05xTmV6Y1JHX2lMSW5rcGhRdUhHQTlsc2w1YUNNWG00Q0hvNGZCN1RGTEY4THBQWE5DMENNUzJiZldjYVl5a0ZKZFlTVDNzd2t1ZWF4aGRWazdDOXpWbE91bzVZZ19XSnN6OGthVzBGNEJpTk1DQVJTcTU4aHN4ZHVUZ3RWTE1MMjN4SUFTa1NwTEQ3SVhR?oc=5",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "Kỷ nguyên vươn mình: Chuyển đổi số là cách mạng công nghệ, dữ liệu là tài nguyên Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "topic": "science"
-    },
-    {
-      "id": "51c7ffce1594cccb1fd9",
-      "title": "Báo chí trong kỷ nguyên chuyển đổi số và AI - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwWnFpNjcyZnlLUnVqVVhGOHRkd2JLSzhGUS1xRGFZNWdMWmxuLWtPRExBTVZjbDZ0XzZHRWFLUUtUWjQzSFJoWEhIV1poTEl5TkxKeVBnX1J1bUZWN0dZVTVWTldCSkJDd01wcmV3U3JkbnFP?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-04T07:59:18+00:00",
-      "summary": "Báo chí trong kỷ nguyên chuyển đổi số và AI Vietnam.vn",
-      "topic": "ai"
-    },
-    {
-      "id": "986dc11d505a0f5b68c4",
-      "title": "Ai chịu trách nhiệm kiểm chứng khi phóng viên sử dụng AI viết báo? - Báo Văn Hóa",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNy16WDg0MWs2S0F5My1QZVRUU09zeVdOZl9hS1N1by0wOFh2RHpUY2Fib3VQNUJUdG13YWwtNlBqNUNSUU5mSXZ4aEdVNmFKb24tWTJmbnpra0l3MFhtSXFMM25XVTA4eldFaGNUTC1kZnE5YnB2Umd0cTE3MGV1WllONWNhbTlFX3dCVkRIUEYxY3c5WHc?oc=5",
-      "source": "Báo Văn Hóa",
-      "published": "2026-12-04T07:59:04+00:00",
-      "summary": "Ai chịu trách nhiệm kiểm chứng khi phóng viên sử dụng AI viết báo? Báo Văn Hóa",
-      "topic": "ai"
-    },
-    {
-      "id": "e6428ec391f804361f3e",
-      "title": "VNU-IS English Challenge 2026: Bàn về trí tuệ nhân tạo và tương lai giáo dục - Báo Nhân Dân điện tử",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHN2NG02Z1huUFBtcHl1V1RjMVJKNENuQXZycEt4SFhsZ1lpR3dfYm1pNXk2VDBteVhTVjQ4bnNfeVJNdndvazRfYlhaRnU4SWJKcEFzYXBXQ0wxQURQdXgtVm5wYW9EOG9fSjFjSmlUSV9MZks2SVpla0hXTVZUMlpvMjFVWC1MdEhueGFIaDBTdlVJdTQ3UTFObVhYS2ViUFA1MS1Gb2RZTlVBbDdGLQ?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "published": "2026-12-04T07:56:03+00:00",
-      "summary": "VNU-IS English Challenge 2026: Bàn về trí tuệ nhân tạo và tương lai giáo dục Báo Nhân Dân điện tử",
       "topic": "ai"
     }
   ]

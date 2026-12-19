@@ -1,8 +1,13 @@
 {
-  "updated_at": "2026-12-19T19:36:26.310347+00:00",
+  "updated_at": "2026-12-19T22:41:02.599556+00:00",
   "status": "ok",
-  "collected_count": 414,
-  "feed_failures": [],
+  "collected_count": 212,
+  "feed_failures": [
+    "HTTP Error 429: Too Many Requests",
+    "HTTP Error 429: Too Many Requests",
+    "HTTP Error 429: Too Many Requests",
+    "HTTP Error 429: Too Many Requests"
+  ],
   "articles": [
     {
       "id": "be3e3e698d8afad5fac6",
@@ -11,6 +16,15 @@
       "source": "Trang Công Nghệ",
       "published": "2026-12-19T19:00:46+00:00",
       "summary": "Gemini Helium: mô hình AI nhanh, rẻ hơn của Google Trang Công Nghệ",
+      "topic": "ai"
+    },
+    {
+      "id": "63033809e59c543f4a8a",
+      "title": "Bộ trưởng Khoa học và Công nghệ đặt 4 bài toán lớn cho trí tuệ nhân tạo Việt Nam - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdXhMM01MdnJTT0dDUFpCZ01NZVAzZEJaaTFPd3ZycEpuWU1zRU9tWjg0N21zcnp4d2w4Ni1wQ2QybC1tc2oxc1NiZkYzaFR0N1JrNFFGMXFOLTFhWkh4UEZDNWRLWkk2T3pkVkMzdk9qNGRra0lvNF9JMzRuZTZXTUcyQkUxWmlHVXEzNWZsdWpYVmdfQ25QWlc5ZGVWaW5nNGtIQWZn?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-19T16:56:51+00:00",
+      "summary": "Bộ trưởng Khoa học và Công nghệ đặt 4 bài toán lớn cho trí tuệ nhân tạo Việt Nam Vietnam.vn",
       "topic": "ai"
     },
     {
@@ -102,6 +116,15 @@
       "published": "2026-12-19T12:06:13+00:00",
       "summary": "The UK faces the risk of recording a record number of cyberattacks in 2026. Vietnam.vn",
       "topic": "security"
+    },
+    {
+      "id": "7cc74e8a9551c4870750",
+      "title": "Nga cảnh báo nguy cơ AI xâm nhập hệ thống phòng thủ hạt nhân - Báo Tin tức và Dân tộc - TTXVN",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWUxHdlRTd0k5bWtFM214UHJwZlNZQTJlT3Y4SlFidXB5b3dsekhSc2l5Tl9pMzVNazh0Uks5MW1hdzFKVVJ3NlRsbzJoQ2N0bkhKNE9JbXhhQmd3akRPQW9nODAzMFNiY0lZUWtkWUFHdkdEWWdEdEs3NHI4ZXJ3emFiZFlYNnZWRXpuODY3a3NDcDVmSEI5R2ZyWEVuLTQ?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "published": "2026-12-19T11:47:09+00:00",
+      "summary": "Nga cảnh báo nguy cơ AI xâm nhập hệ thống phòng thủ hạt nhân Báo Tin tức và Dân tộc - TTXVN",
+      "topic": "ai"
     },
     {
       "id": "daec30d8c4ab4682c25b",
@@ -272,7 +295,7 @@
       "source": "Báo Tin tức và Dân tộc - TTXVN",
       "published": "2026-12-19T08:32:50+00:00",
       "summary": "AI thay đổi cuộc chơi an ninh mạng, Việt Nam ứng phó ra sao? Báo Tin tức và Dân tộc - TTXVN",
-      "topic": "security"
+      "topic": "ai"
     },
     {
       "id": "a3e8e3caff926ea2a4c0",
@@ -506,7 +529,7 @@
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "published": "2026-12-19T03:00:16+00:00",
       "summary": "Ra mắt Mạng lưới chuyên gia AI Việt Nam toàn cầu, khơi thông nguồn lực trí tuệ quốc tế Tạp chí Kinh tế - Tài chính Online",
-      "topic": "science"
+      "topic": "ai"
     },
     {
       "id": "640ab91841c13a0a2daf",
@@ -794,7 +817,7 @@
       "source": "VnEconomy",
       "published": "2026-12-18T14:47:55+00:00",
       "summary": "AI đang \"thay đổi cuộc chơi\" an ninh mạng: Ba trụ cột phòng vệ cấp thiết cho Việt Nam VnEconomy",
-      "topic": "security"
+      "topic": "ai"
     },
     {
       "id": "bb48bae31971a80f6c9f",
@@ -938,7 +961,7 @@
       "source": "https://mst.gov.vn/",
       "published": "2026-12-18T13:26:00+00:00",
       "summary": "Mở rộng cơ hội hợp tác về bán dẫn, trí tuệ nhân tạo với bang Oregon (Hoa Kỳ) https://mst.gov.vn/",
-      "topic": "science"
+      "topic": "ai"
     },
     {
       "id": "51b91d44dcdfa75ad143",
@@ -1055,7 +1078,7 @@
       "source": "Báo Tin tức và Dân tộc - TTXVN",
       "published": "2026-12-18T10:54:07+00:00",
       "summary": "Dự báo thế giới 2027: Nỗi lo bong bóng AI và rủi ro tấn công mạng mang tính hệ thống Báo Tin tức và Dân tộc - TTXVN",
-      "topic": "security"
+      "topic": "ai"
     },
     {
       "id": "8421d93d9f84ae767679",
@@ -1487,7 +1510,7 @@
       "source": "Báo Tin tức và Dân tộc - TTXVN",
       "published": "2026-12-18T05:48:46+00:00",
       "summary": "AI có thể rút ngắn thời gian tấn công mạng xuống chỉ còn vài phút Báo Tin tức và Dân tộc - TTXVN",
-      "topic": "security"
+      "topic": "ai"
     },
     {
       "id": "445e68195e628417d07f",
@@ -1805,6 +1828,15 @@
       "topic": "robot"
     },
     {
+      "id": "489e03888b6a54bc6a79",
+      "title": "Robot hình người Trung Quốc bò trườn trong hang động diễn tập giải cứu người - vtcnews.vn",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOXVveE9GRUd0MFZ5MnZHRmtVWkh1NkMxeXpleEoxSlR3S1Rza09jejMwMjF5ZEpNaXJ2a2FiLWRJZksxUzEyQXczUGhjRjMwbTR1VmFjUzFPd0EyT210cVlzdF9aN1ZHTS1YSl9vNUtLUzdKTXR2Z3Y2eFR1MW85YkNGSzF3Q1ZvRU9jSjcxeE50a3FzQXZXdWU4b2JnazZPdmIxWGlvXzBxcklQWkE0?oc=5",
+      "source": "vtcnews.vn",
+      "published": "2026-12-18T01:25:40+00:00",
+      "summary": "Robot hình người Trung Quốc bò trườn trong hang động diễn tập giải cứu người vtcnews.vn",
+      "topic": "robot"
+    },
+    {
       "id": "5df396bbff064182959c",
       "title": "Nghi vấn xảy ra sự cố an ninh mạng tại Bộ Ngoại giao Mỹ - Vietnam+ (VietnamPlus)",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLXZMMzc5emd1ZVhVd200aXgwcVdoMC1Tb1hseGhRX3ltTkRHV3NXMkp2WkFxQl93YWhXVmg0QjU1bmJVZ1VCODE3SEE0YlJWSFN3Vl9XeldSZmg5V3NCbFJ5WVFVcTVlekdPYnZoZGQ2Qlc3alN4VmxBVjRuQ29XV0xhYTJzZmxIUERKZlZpWjd2T3Q2UGh4cDZkM0psZXc?oc=5",
@@ -1991,7 +2023,7 @@
       "source": "Báo Nhân Dân điện tử",
       "published": "2026-12-17T16:10:13+00:00",
       "summary": "Tận dụng cơ hội từ trí tuệ nhân tạo để phát triển thế hệ kỳ lân công nghệ Việt Nam Báo Nhân Dân điện tử",
-      "topic": "science"
+      "topic": "ai"
     },
     {
       "id": "c3866d0e882a07864585",
@@ -3206,7 +3238,7 @@
       "source": "Báo Tin tức và Dân tộc - TTXVN",
       "published": "2026-12-16T14:10:38+00:00",
       "summary": "Anh cảnh báo tấn công mạng sử dụng AI nhằm vào hệ thống ngân hàng Báo Tin tức và Dân tộc - TTXVN",
-      "topic": "security"
+      "topic": "ai"
     },
     {
       "id": "5061b7e4be199d046720",
@@ -4475,33 +4507,6 @@
       "source": "Vietnam+ (VietnamPlus)",
       "published": "2026-12-15T09:41:40+00:00",
       "summary": "Meta mở rộng hợp tác tại Việt Nam về phát triển AI và công nghệ số Vietnam+ (VietnamPlus)",
-      "topic": "ai"
-    },
-    {
-      "id": "ea64e3942ddb49b96280",
-      "title": "Thủ tướng Babiš chỉ trích lãnh đạo cơ quan an ninh mạng sau vụ tấn công vào hệ thống Bộ Nội vụ - TAMDA MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFZjWFMwbzRFbjhEdWdsWFRoOWN4dXZva01jS2ZQM3pTUDU5MjVfMkg1Y2ZrU3BwdE9lNkgyMy04SDM5bWF6UUlJM0tSLWE5LVFwZEl4WlJEWHp2U1pvVWdmU0E2TG1mbGZidUFucE92V2NZcnpVeENpRXBZcUlia1RGT3ZEakpOX1prdHFRSTd0aFlNelZXcFdDYW9LdFhLRUxPQnJ3?oc=5",
-      "source": "TAMDA MEDIA",
-      "published": "2026-12-15T09:38:22+00:00",
-      "summary": "Thủ tướng Babiš chỉ trích lãnh đạo cơ quan an ninh mạng sau vụ tấn công vào hệ thống Bộ Nội vụ TAMDA MEDIA",
-      "topic": "security"
-    },
-    {
-      "id": "5dff2a6d8367e95a2cd0",
-      "title": "Tăng tốc làm chủ công nghệ chiến lược, tạo ra sản phẩm cụ thể có thể nhìn thấy và kiểm chứng được - chinhsachcuocsong.vnanet.vn",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdEQwak8ycTNfQjVIa0N1QWl0azl4MV9BQTNjcW9PeUxfeGlseGIzaXFhcmhBZk5JaU9kRGx3RVl0M0tscDFsRExLWXEzMU8wTmFwUU9QdU9kaEd1R2NDMno5WTRweXA2ZHFadEN2dFUwdzg3Yk1PSUEtRU1ja1VOZWtobUZsWXBoY2pLcndvbU82QjVJSEJiUmgyZFd6OWc4cGR1MjAwelU4LW9vbHJydzFPNmtoWkZ0bXRtVUF4U2JOZXdhWXhoZXhzZnZyQXIzMEtIS25PUFZQbTRn?oc=5",
-      "source": "chinhsachcuocsong.vnanet.vn",
-      "published": "2026-12-15T09:34:00+00:00",
-      "summary": "Tăng tốc làm chủ công nghệ chiến lược, tạo ra sản phẩm cụ thể có thể nhìn thấy và kiểm chứng được chinhsachcuocsong.vnanet.vn",
-      "topic": "science"
-    },
-    {
-      "id": "e1706cbf4037a361bb96",
-      "title": "Nước Anh và thế lưỡng nan mang tên trí tuệ nhân tạo - Bnews.vn",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYjZLVlNjbzRHbF9hazVCU3ZMbDlvbEVsRDFMZG1fR0dyWDZUbHNYTnZLb0JWZ0FVU2NGTEZwR3RpUElINmRhMko4dEtReTRYNDZyTVY2UEhjS1BrR0k4Rm9OWFozTmUtVDFoLW82aG5kd2hwS19WSU8xX3ZpejV5NEtBdDE2aEE?oc=5",
-      "source": "Bnews.vn",
-      "published": "2026-12-15T09:31:32+00:00",
-      "summary": "Nước Anh và thế lưỡng nan mang tên trí tuệ nhân tạo Bnews.vn",
       "topic": "ai"
     }
   ]

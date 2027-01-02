@@ -1,8 +1,20 @@
 {
-  "updated_at": "2027-01-02T03:34:40.137501+00:00",
-  "status": "ok",
-  "collected_count": 403,
-  "feed_failures": [],
+  "updated_at": "2027-01-02T11:01:30.444213+00:00",
+  "status": "cached",
+  "collected_count": 0,
+  "feed_failures": [
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable"
+  ],
   "articles": [
     {
       "id": "47fba6851e8724e6ecf3",
